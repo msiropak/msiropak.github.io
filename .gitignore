@@ -1,0 +1,15 @@
+# Next.js / Node
+/node_modules
+/.next/
+/.next-preview/
+/out/
+/build
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+
+# Local reference documents, transcripts & review captures (keep private / large binary docs out of git)
+/Supplementary documents/
+/Portfolio_Website_References.docx
+/.impeccable/review/

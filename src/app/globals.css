@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F8FAFC;
+  --surface: #E6EEF4;
+  --surface-raised: #FFFFFF;
+  --ink: #163056;
+  --muted: #475E78;
+  --accent: #0F766E;
+  --accent-hover: #0C5F59;
+  --accent-ink: #F8FAFC;
+  --highlight: #163056;
+  --hairline: rgba(22, 48, 86, 0.11);
+  --hairline-strong: rgba(22, 48, 86, 0.22);
+  --ease-mineral: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--ink);
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+a {
+  text-underline-offset: 4px;
+}
+
+/* Browser surfaces themed to azurite-quartz */
+::selection {
+  background-color: #0F766E;
+  color: #F8FAFC;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-serif-display {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.font-mono-data {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Quiet custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(22, 48, 86, 0.2);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(22, 48, 86, 0.36);
+}
+
+@keyframes panelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroRise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.accordion-grid {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 300ms var(--ease-mineral),
+    opacity 220ms ease-out;
+}
+
+.accordion-grid[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.accordion-inner {
+  overflow: hidden;
+}
+
+.btn-tactile {
+  transition:
+    transform 150ms var(--ease-mineral),
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.btn-tactile:active {
+  transform: scale(0.98);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .animate-panel {
+    animation: panelEnter 280ms var(--ease-mineral) both;
+  }
+
+  .hero-rise-1 {
+    animation: heroRise 420ms var(--ease-mineral) 0ms both;
+  }
+
+  .hero-rise-2 {
+    animation: heroRise 420ms var(--ease-mineral) 70ms both;
+  }
+
+  .hero-rise-3 {
+    animation: heroRise 420ms var(--ease-mineral) 140ms both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .accordion-grid,
+  .btn-tactile,
+  .btn-tactile:hover,
+  .btn-tactile:active,
+  .animate-panel,
+  .hero-rise-1,
+  .hero-rise-2,
+  .hero-rise-3 {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}

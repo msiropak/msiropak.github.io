@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T14:58:32.434Z",
+  "title": "Design System: Md. Saidul Islam Ropak Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "malachite-teal": {
+        "role": "primary",
+        "displayName": "Malachite Teal",
+        "canonical": "oklch(51.1% 0.086 186.4)",
+        "tonalRamp": [
+          "oklch(15% 0.03 186.4)",
+          "oklch(26% 0.056 186.4)",
+          "oklch(38% 0.086 186.4)",
+          "oklch(50% 0.086 186.4)",
+          "oklch(62% 0.086 186.4)",
+          "oklch(74% 0.086 186.4)",
+          "oklch(85% 0.056 186.4)",
+          "oklch(95% 0.017 186.4)"
+        ]
+      },
+      "malachite-deep": {
+        "role": "primary",
+        "displayName": "Malachite Deep",
+        "canonical": "oklch(43.9% 0.073 187.1)",
+        "tonalRamp": [
+          "oklch(15% 0.026 187.1)",
+          "oklch(26% 0.047 187.1)",
+          "oklch(38% 0.073 187.1)",
+          "oklch(50% 0.073 187.1)",
+          "oklch(62% 0.073 187.1)",
+          "oklch(74% 0.073 187.1)",
+          "oklch(85% 0.047 187.1)",
+          "oklch(95% 0.015 187.1)"
+        ]
+      },
+      "mint-on-dark": {
+        "role": "primary",
+        "displayName": "Mint on Dark",
+        "canonical": "oklch(85.5% 0.125 181.1)",
+        "tonalRamp": [
+          "oklch(15% 0.044 181.1)",
+          "oklch(26% 0.081 181.1)",
+          "oklch(38% 0.125 181.1)",
+          "oklch(50% 0.125 181.1)",
+          "oklch(62% 0.125 181.1)",
+          "oklch(74% 0.125 181.1)",
+          "oklch(85% 0.081 181.1)",
+          "oklch(95% 0.025 181.1)"
+        ]
+      },
+      "quartz-ground": {
+        "role": "neutral",
+        "displayName": "Quartz Ground",
+        "canonical": "oklch(98.4% 0.003 247.9)",
+        "tonalRamp": [
+          "oklch(15% 0.001 247.9)",
+          "oklch(26% 0.002 247.9)",
+          "oklch(38% 0.003 247.9)",
+          "oklch(50% 0.003 247.9)",
+          "oklch(62% 0.003 247.9)",
+          "oklch(74% 0.003 247.9)",
+          "oklch(85% 0.002 247.9)",
+          "oklch(95% 0.001 247.9)"
+        ]
+      },
+      "mist-feldspar": {
+        "role": "neutral",
+        "displayName": "Mist Feldspar",
+        "canonical": "oklch(94.5% 0.012 239.9)",
+        "tonalRamp": [
+          "oklch(15% 0.004 239.9)",
+          "oklch(26% 0.008 239.9)",
+          "oklch(38% 0.012 239.9)",
+          "oklch(50% 0.012 239.9)",
+          "oklch(62% 0.012 239.9)",
+          "oklch(74% 0.012 239.9)",
+          "oklch(85% 0.008 239.9)",
+          "oklch(95% 0.002 239.9)"
+        ]
+      },
+      "mist-feldspar-hover": {
+        "role": "neutral",
+        "displayName": "Mist Feldspar Hover",
+        "canonical": "oklch(91.5% 0.021 243.4)",
+        "tonalRamp": [
+          "oklch(15% 0.007 243.4)",
+          "oklch(26% 0.014 243.4)",
+          "oklch(38% 0.021 243.4)",
+          "oklch(50% 0.021 243.4)",
+          "oklch(62% 0.021 243.4)",
+          "oklch(74% 0.021 243.4)",
+          "oklch(85% 0.014 243.4)",
+          "oklch(95% 0.004 243.4)"
+        ]
+      },
+      "pure-quartz": {
+        "role": "neutral",
+        "displayName": "Pure Quartz",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(50% 0 0)",
+          "oklch(62% 0 0)",
+          "oklch(74% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "azurite-ink": {
+        "role": "neutral",
+        "displayName": "Azurite Ink",
+        "canonical": "oklch(31% 0.076 258)",
+        "tonalRamp": [
+          "oklch(15% 0.027 258)",
+          "oklch(26% 0.049 258)",
+          "oklch(38% 0.076 258)",
+          "oklch(50% 0.076 258)",
+          "oklch(62% 0.076 258)",
+          "oklch(74% 0.076 258)",
+          "oklch(85% 0.049 258)",
+          "oklch(95% 0.015 258)"
+        ]
+      },
+      "azurite-deep": {
+        "role": "neutral",
+        "displayName": "Azurite Deep",
+        "canonical": "oklch(25.3% 0.06 258.6)",
+        "tonalRamp": [
+          "oklch(15% 0.021 258.6)",
+          "oklch(26% 0.039 258.6)",
+          "oklch(38% 0.06 258.6)",
+          "oklch(50% 0.06 258.6)",
+          "oklch(62% 0.06 258.6)",
+          "oklch(74% 0.06 258.6)",
+          "oklch(85% 0.039 258.6)",
+          "oklch(95% 0.012 258.6)"
+        ]
+      },
+      "muted-slate": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "oklch(47.4% 0.051 251.9)",
+        "tonalRamp": [
+          "oklch(15% 0.018 251.9)",
+          "oklch(26% 0.033 251.9)",
+          "oklch(38% 0.051 251.9)",
+          "oklch(50% 0.051 251.9)",
+          "oklch(62% 0.051 251.9)",
+          "oklch(74% 0.051 251.9)",
+          "oklch(85% 0.033 251.9)",
+          "oklch(95% 0.01 251.9)"
+        ]
+      },
+      "accent-ink": {
+        "role": "neutral",
+        "displayName": "Accent Ink",
+        "canonical": "oklch(98.4% 0.003 247.9)",
+        "tonalRamp": [
+          "oklch(15% 0.001 247.9)",
+          "oklch(26% 0.002 247.9)",
+          "oklch(38% 0.003 247.9)",
+          "oklch(50% 0.003 247.9)",
+          "oklch(62% 0.003 247.9)",
+          "oklch(74% 0.003 247.9)",
+          "oklch(85% 0.002 247.9)",
+          "oklch(95% 0.001 247.9)"
+        ]
+      },
+      "mist-on-dark": {
+        "role": "neutral",
+        "displayName": "Mist on Dark",
+        "canonical": "oklch(87.6% 0.022 245.9)",
+        "tonalRamp": [
+          "oklch(15% 0.008 245.9)",
+          "oklch(26% 0.014 245.9)",
+          "oklch(38% 0.022 245.9)",
+          "oklch(50% 0.022 245.9)",
+          "oklch(62% 0.022 245.9)",
+          "oklch(74% 0.022 245.9)",
+          "oklch(85% 0.014 245.9)",
+          "oklch(95% 0.004 245.9)"
+        ]
+      },
+      "hairline-subtle": {
+        "role": "neutral",
+        "displayName": "Hairline Subtle",
+        "canonical": "oklch(31% 0.076 258 / 0.11)",
+        "tonalRamp": [
+          "oklch(15% 0.027 258 / 0.11)",
+          "oklch(26% 0.049 258 / 0.11)",
+          "oklch(38% 0.076 258 / 0.11)",
+          "oklch(50% 0.076 258 / 0.11)",
+          "oklch(62% 0.076 258 / 0.11)",
+          "oklch(74% 0.076 258 / 0.11)",
+          "oklch(85% 0.049 258 / 0.11)",
+          "oklch(95% 0.015 258 / 0.11)"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "oklch(31% 0.076 258 / 0.22)",
+        "tonalRamp": [
+          "oklch(15% 0.027 258 / 0.22)",
+          "oklch(26% 0.049 258 / 0.22)",
+          "oklch(38% 0.076 258 / 0.22)",
+          "oklch(50% 0.076 258 / 0.22)",
+          "oklch(62% 0.076 258 / 0.22)",
+          "oklch(74% 0.076 258 / 0.22)",
+          "oklch(85% 0.049 258 / 0.22)",
+          "oklch(95% 0.015 258 / 0.22)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Primary H1 hero title: Md. Saidul Islam Ropak (2.25rem mobile / 3rem tablet-up)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Primary section headings (Research interests, Peer-reviewed publications, Experience — Pharmaceutical R&D & scientific software, Education, Honors & awards, Academic & community leadership, Technical training & certifications, Gallery)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Publication article titles, lightbox header titles, and R&D platform sub-headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Biographical paragraphs, narrative abstracts, research interests, and R&D descriptions capped at 68ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Top navigation links and CV button (0.75rem), buttons, molecule tabs, filter pills, proof inspection triggers, captions, and WebGL HUD controls at 12px minimum."
+      },
+      "mono": {
+        "displayName": "Mono Data",
+        "purpose": "Tabular chemical formulas, DOIs, BibTeX blocks, degree GPAs, gallery/slide counters, email, credential IDs, and dates at 12px minimum."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-mineral",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Primary exponential deceleration curve (--ease-mineral) used across hero entrances, panel/lightbox switches, accordions, tactile press, and WAAPI scroll reveals."
+      },
+      {
+        "name": "hero-rise",
+        "value": "420ms cubic-bezier(0.22, 1, 0.36, 1) (0ms/70ms/140ms)",
+        "purpose": "Three-step staggered hero entrance (.hero-rise-1/2/3), disabled under prefers-reduced-motion: reduce."
+      },
+      {
+        "name": "accordion-grid",
+        "value": "300ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "CSS grid-template-rows (0fr to 1fr) + 220ms opacity transition for mobile navigation and BibTeX citation drawers."
+      },
+      {
+        "name": "tactile-press",
+        "value": "150ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Interactive button active scale compression (scale 0.98) paired with 180ms color/border transitions (.btn-tactile), suppressed to transform: none under prefers-reduced-motion: reduce."
+      },
+      {
+        "name": "scroll-reveal",
+        "value": "420ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Scroll-activated WAAPI section entrance preserving initial opacity: 1 for static/above-the-fold renders."
+      },
+      {
+        "name": "smooth-scroll",
+        "value": "smooth",
+        "purpose": "Anchor section scrolling on html, disabled via prefers-reduced-motion: reduce."
+      },
+      {
+        "name": "molecular-spin",
+        "value": "y-axis 0.45",
+        "purpose": "Continuous 3Dmol WebGL rotation, automatically gated off by prefers-reduced-motion: reduce matchMedia listener unless explicitly toggled."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Malachite-teal CV action button in mobile drawer (10px x 16px, 0.875rem) with --ease-mineral tactile press (0.98).",
+      "html": "<a href=\"#cv\" class=\"ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M12 18v-6\"/><path d=\"m9 15 3 3 3-3\"/></svg><span>CV</span></a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 6px; border-radius: 8px; background-color: var(--accent, #0F766E); color: var(--accent-ink, #F8FAFC); padding: 10px 16px; font-family: var(--font-sans), system-ui, sans-serif; font-size: 0.875rem; font-weight: 500; text-decoration: none; text-underline-offset: 4px; border: none; cursor: pointer; transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease; } .ds-btn-primary:hover { background-color: var(--accent-hover, #0C5F59); } .ds-btn-primary:active { transform: scale(0.98); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent, #0F766E); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Outlined Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Compact Pure Quartz outlined button (6px x 12px, 0.75rem) with tactile press and subtle teal border hover for BibTeX citations and copy email.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/></svg><span>BibTeX</span></button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 6px; border-radius: 8px; border: 1px solid var(--hairline-strong, rgba(22, 48, 86, 0.22)); background-color: var(--surface-raised, #FFFFFF); color: var(--ink, #163056); padding: 6px 12px; font-family: var(--font-sans), system-ui, sans-serif; font-size: 0.75rem; font-weight: 500; cursor: pointer; transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease, border-color 180ms ease; } .ds-btn-secondary:hover { background-color: var(--surface, #E6EEF4); border-color: rgba(15, 118, 110, 0.45); } .ds-btn-secondary:active { transform: scale(0.98); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--accent, #0F766E); outline-offset: 2px; }"
+    },
+    {
+      "name": "Compact Accent Button",
+      "kind": "button",
+      "refersTo": "button-compact-accent",
+      "description": "Compact malachite-teal button with diagonal external-link hover nudge for DOI links and navbar CV download.",
+      "html": "<a href=\"#doi\" class=\"ds-btn-compact\"><span>DOI</span><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" class=\"ds-btn-ext\"><path d=\"M15 3h6v6\"/><path d=\"M10 14 21 3\"/><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"/></svg></a>",
+      "css": ".ds-btn-compact { display: inline-flex; align-items: center; gap: 6px; border-radius: 8px; background-color: var(--accent, #0F766E); color: var(--accent-ink, #F8FAFC); padding: 6px 12px; font-family: var(--font-sans), system-ui, sans-serif; font-size: 0.75rem; font-weight: 500; text-decoration: none; text-underline-offset: 4px; border: none; cursor: pointer; transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease; } .ds-btn-compact:hover { background-color: var(--accent-hover, #0C5F59); } .ds-btn-compact:active { transform: scale(0.98); } .ds-btn-ext { transition: transform 200ms ease; } .ds-btn-compact:hover .ds-btn-ext { transform: translate(2px, -2px); } .ds-btn-compact:focus-visible { outline: 2px solid var(--accent, #0F766E); outline-offset: 2px; }"
+    },
+    {
+      "name": "Molecule & Gallery Filter Strip",
+      "kind": "button",
+      "refersTo": "tab-pill-active",
+      "description": "Tactile keyboard-navigable tablist synced with Research interests (2-Methylimidazole, Caffeine, Ibuprofen, Acetaminophen) and gallery filter pills inverting from #E6EEF4 (#D8E5F0 hover) to #163056.",
+      "html": "<div class=\"ds-tabs-wrap\"><div class=\"ds-tablist\" role=\"tablist\"><button type=\"button\" role=\"tab\" class=\"ds-tab ds-tab-active\" aria-selected=\"true\">2-Methylimidazole</button><button type=\"button\" role=\"tab\" class=\"ds-tab\" aria-selected=\"false\">Caffeine</button><button type=\"button\" role=\"tab\" class=\"ds-tab\" aria-selected=\"false\">Ibuprofen</button><button type=\"button\" role=\"tab\" class=\"ds-tab\" aria-selected=\"false\">Acetaminophen</button></div><div class=\"ds-filter-group\" role=\"group\"><button type=\"button\" class=\"ds-pill ds-pill-active\" aria-pressed=\"true\">All (14)</button><button type=\"button\" class=\"ds-pill\" aria-pressed=\"false\">ACME Awards &amp; Launches</button></div></div>",
+      "css": ".ds-tabs-wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; } .ds-tablist, .ds-filter-group { display: flex; flex-wrap: wrap; gap: 6px; } .ds-tab, .ds-pill { cursor: pointer; border: none; border-radius: 8px; padding: 6px 12px; font-family: var(--font-sans), system-ui, sans-serif; font-size: 0.75rem; font-weight: 500; background-color: var(--surface, #E6EEF4); color: var(--ink, #163056); transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1), color 180ms ease, background-color 180ms ease; } .ds-tab:hover, .ds-pill:hover { background-color: #D8E5F0; } .ds-tab:active, .ds-pill:active { transform: scale(0.98); } .ds-tab-active, .ds-tab-active:hover, .ds-pill-active, .ds-pill-active:hover { background-color: var(--ink, #163056); color: var(--accent-ink, #F8FAFC); } .ds-tab:focus-visible, .ds-pill:focus-visible { outline: 2px solid var(--accent, #0F766E); outline-offset: 2px; }"
+    },
+    {
+      "name": "Interactive 3D Molecular Viewport & HUD",
+      "kind": "custom",
+      "refersTo": "webgl-toggle-active",
+      "description": "16px Pure Quartz workbench synced 1-to-1 with Research interests, housing the #163056 3Dmol WebGL stage, clickable #0F223F/85 formula badge with #5EEAD4 slash, and #0F766E active render-style HUD.",
+      "html": "<div class=\"ds-mol-box\"><div class=\"ds-mol-head\"><span class=\"ds-mol-title\">Interactive 3D Molecular Workbench</span><span class=\"ds-mol-meta\">Aligned: Porous Materials</span></div><div class=\"ds-mol-stage\"><button type=\"button\" class=\"ds-mol-chip\"><span class=\"ds-mol-f\">C4H6N2</span><span class=\"ds-mol-slash\">/</span><span>ZIF-8 MOF Organic Linker</span><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/></svg></button><svg viewBox=\"0 0 320 140\" class=\"ds-mol-sketch\" role=\"img\" aria-label=\"3D molecular viewport schematic\"><circle cx=\"132\" cy=\"70\" r=\"14\" fill=\"#0F766E\" stroke=\"#5EEAD4\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"64\" x2=\"176\" y2=\"48\" stroke=\"#CBD8E4\" stroke-width=\"2.2\"/><circle cx=\"188\" cy=\"42\" r=\"10\" fill=\"#E6EEF4\"/><line x1=\"145\" y1=\"76\" x2=\"178\" y2=\"94\" stroke=\"#CBD8E4\" stroke-width=\"2.2\"/><circle cx=\"190\" cy=\"100\" r=\"12\" fill=\"#5EEAD4\"/></svg><div class=\"ds-mol-hud\"><button type=\"button\" class=\"ds-mol-style ds-mol-style-on\" aria-pressed=\"true\">Ball &amp; Stick</button><button type=\"button\" class=\"ds-mol-style\" aria-pressed=\"false\">Stick</button><button type=\"button\" class=\"ds-mol-style\" aria-pressed=\"false\">Spacefill</button></div></div></div>",
+      "css": ".ds-mol-box { border-radius: 16px; border: 1px solid var(--hairline, rgba(22, 48, 86, 0.11)); background-color: var(--surface-raised, #FFFFFF); color: var(--ink, #163056); padding: 16px; font-family: var(--font-sans), system-ui, sans-serif; } .ds-mol-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; border-bottom: 1px solid var(--hairline, rgba(22, 48, 86, 0.11)); padding-bottom: 10px; margin-bottom: 12px; } .ds-mol-title { font-size: 0.75rem; font-weight: 600; } .ds-mol-meta { font-family: var(--font-mono), monospace; font-size: 0.75rem; color: var(--muted, #475E78); } .ds-mol-stage { position: relative; height: 220px; border-radius: 12px; border: 1px solid var(--hairline-strong, rgba(22, 48, 86, 0.22)); background-color: var(--ink, #163056); overflow: hidden; display: flex; align-items: center; justify-content: center; } .ds-mol-sketch { width: 100%; height: 140px; } .ds-mol-chip { position: absolute; left: 12px; top: 12px; display: inline-flex; align-items: center; gap: 6px; border: none; border-radius: 6px; background-color: rgba(15, 34, 63, 0.85); color: #F8FAFC; padding: 4px 10px; font-size: 0.75rem; font-weight: 500; cursor: pointer; } .ds-mol-f { font-family: var(--font-mono), monospace; } .ds-mol-slash { color: #5EEAD4; } .ds-mol-hud { position: absolute; right: 12px; bottom: 12px; display: flex; gap: 6px; border-radius: 8px; background-color: rgba(15, 34, 63, 0.9); padding: 4px; } .ds-mol-style { border: none; border-radius: 4px; background: transparent; color: #CBD8E4; padding: 4px 8px; font-size: 0.75rem; font-weight: 500; cursor: pointer; } .ds-mol-style:hover { color: #F8FAFC; } .ds-mol-style-on { background-color: #0F766E; color: #F8FAFC; }"
+    },
+    {
+      "name": "Publication Metric Chip",
+      "kind": "chip",
+      "refersTo": "chip-metric",
+      "description": "12px tabular monospace badge displaying verified journal impact, removal efficiency, and model fits.",
+      "html": "<div class=\"ds-chip-row\"><span class=\"ds-chip-metric\">Elsevier Q1 · IF 4.9</span><span class=\"ds-chip-metric\">qm = 106.38 mg/g</span></div>",
+      "css": ".ds-chip-row { display: flex; flex-wrap: wrap; gap: 8px; } .ds-chip-metric { display: inline-block; border-radius: 6px; border: 1px solid var(--hairline, rgba(22, 48, 86, 0.11)); background-color: var(--surface-raised, #FFFFFF); color: var(--ink, #163056); padding: 2px 10px; font-family: var(--font-mono), ui-monospace, monospace; font-variant-numeric: tabular-nums; font-size: 0.75rem; line-height: 1.4; }"
+    },
+    {
+      "name": "Hairline Accordion Disclosure",
+      "kind": "custom",
+      "refersTo": "card-inner",
+      "description": "CSS grid-template-rows (0fr to 1fr) disclosure used for mobile navigation and collapsible BibTeX citations with compact dark Copy action.",
+      "html": "<div class=\"ds-acc-wrap\"><button type=\"button\" class=\"ds-acc-trigger\" aria-expanded=\"true\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/></svg><span>Hide BibTeX</span></button><div class=\"ds-acc-grid\" data-open=\"true\"><div class=\"ds-acc-inner\"><div class=\"ds-acc-body\"><div class=\"ds-acc-bar\"><span class=\"ds-acc-label\">BibTeX citation</span><button type=\"button\" class=\"ds-acc-copy\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/></svg><span>Copy</span></button></div><pre class=\"ds-acc-pre\">@article{ropak2025fe3o4, journal={Colloids Surf. A}, volume={704}, pages={135477}, year={2025}}</pre></div></div></div></div>",
+      "css": ".ds-acc-wrap { border-top: 1px solid var(--hairline, rgba(22, 48, 86, 0.11)); border-bottom: 1px solid var(--hairline, rgba(22, 48, 86, 0.11)); padding: 14px 0; font-family: var(--font-sans), system-ui, sans-serif; } .ds-acc-trigger { display: inline-flex; align-items: center; gap: 6px; border-radius: 8px; border: 1px solid var(--hairline-strong, rgba(22, 48, 86, 0.22)); background: var(--surface-raised, #FFFFFF); padding: 6px 12px; font-size: 0.75rem; font-weight: 500; color: var(--ink, #163056); cursor: pointer; transition: background-color 180ms ease, transform 150ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-acc-trigger:hover { background-color: var(--surface, #E6EEF4); } .ds-acc-trigger:active, .ds-acc-copy:active { transform: scale(0.98); } .ds-acc-grid { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows 300ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease-out; } .ds-acc-grid[data-open=\"true\"] { grid-template-rows: 1fr; opacity: 1; } .ds-acc-inner { overflow: hidden; } .ds-acc-body { margin-top: 10px; border-radius: 12px; border: 1px solid var(--hairline, rgba(22, 48, 86, 0.11)); background-color: var(--surface, #E6EEF4); padding: 16px; } .ds-acc-bar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; } .ds-acc-label { font-family: var(--font-mono), monospace; font-size: 0.75rem; font-weight: 500; color: var(--ink, #163056); } .ds-acc-copy { display: inline-flex; align-items: center; gap: 6px; border: none; border-radius: 6px; background-color: var(--ink, #163056); color: var(--accent-ink, #F8FAFC); padding: 4px 10px; font-size: 0.75rem; font-weight: 500; cursor: pointer; } .ds-acc-pre { margin: 0; font-family: var(--font-mono), monospace; font-size: 0.75rem; color: var(--ink, #163056); white-space: pre-wrap; }"
+    },
+    {
+      "name": "Dark Azurite Inspector Panel",
+      "kind": "card",
+      "refersTo": "card-dark",
+      "description": "High-contrast #163056 focal panel with 280ms panel entrance, module title leading above #5EEAD4 domain tag, and method scope.",
+      "html": "<div class=\"ds-card-dark\"><div class=\"ds-card-dark-title\">Drug-Excipient Compatibility</div><div class=\"ds-card-dark-domain\">Formulation &amp; Biopharmaceutics</div><p class=\"ds-card-dark-body\">Screens API-excipient chemical interaction mechanisms and flags formulation compatibility risks early.</p><div class=\"ds-card-dark-footer\"><strong>Method scope:</strong> Functional-group reactivity mapping &amp; stress rationale</div></div>",
+      "css": ".ds-card-dark { border-radius: 12px; background-color: var(--ink, #163056); color: var(--accent-ink, #F8FAFC); padding: 16px; font-family: var(--font-sans), system-ui, sans-serif; } .ds-card-dark-title { font-size: 1rem; font-weight: 600; line-height: 1.4; } .ds-card-dark-domain { margin-top: 2px; font-size: 0.75rem; font-weight: 500; color: #5EEAD4; } .ds-card-dark-body { margin: 8px 0 0; font-size: 0.75rem; line-height: 1.625; color: var(--surface, #E6EEF4); } .ds-card-dark-footer { margin-top: 12px; border-top: 1px solid rgba(255, 255, 255, 0.15); padding-top: 10px; font-size: 0.75rem; color: #CBD8E4; } .ds-card-dark-footer strong { font-weight: 500; color: #F8FAFC; }"
+    },
+    {
+      "name": "Media Lightbox & Figure Viewer",
+      "kind": "custom",
+      "refersTo": "card-outer",
+      "description": "Full-screen #0F223F/88 modal framing unclipped graphical abstracts, awards, and certificate scans with Tab/Shift+Tab focus trap, focus restoration, and Escape/Arrow navigation.",
+      "html": "<div class=\"ds-lb-backdrop\"><div class=\"ds-lb-dialog\" role=\"dialog\" aria-modal=\"true\"><div class=\"ds-lb-head\"><div class=\"ds-lb-titles\"><div class=\"ds-lb-title\">Graphical Abstract — Fe3O4/SCB Nanocomposite</div><div class=\"ds-lb-sub\">Colloids Surf. A 704, 135477 (2025) · DOI: 10.1016/j.colsurfa.2024.135477</div></div><div class=\"ds-lb-actions\"><span class=\"ds-lb-count\">1 / 3</span><button type=\"button\" class=\"ds-lb-close\" aria-label=\"Close viewer\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg></button></div></div><div class=\"ds-lb-stage\"><button type=\"button\" class=\"ds-lb-nav ds-lb-prev\" aria-label=\"Previous image\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m15 18-6-6 6-6\"/></svg></button><div class=\"ds-lb-frame\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><line x1=\"21\" x2=\"16.65\" y1=\"21\" y2=\"16.65\"/><line x1=\"11\" x2=\"11\" y1=\"8\" y2=\"14\"/><line x1=\"8\" x2=\"14\" y1=\"11\" y2=\"11\"/></svg><span>Unclipped object-contain figure / certificate stage (#FFFFFF)</span></div><button type=\"button\" class=\"ds-lb-nav ds-lb-next\" aria-label=\"Next image\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m9 18 6-6-6-6\"/></svg></button></div><div class=\"ds-lb-foot\"><span>Primary figure caption from published study or verified certificate.</span><span class=\"ds-lb-hint\">Use Left / Right arrows or Esc</span></div></div></div>",
+      "css": ".ds-lb-backdrop { border-radius: 16px; background-color: rgba(15, 34, 63, 0.88); padding: 18px; backdrop-filter: blur(8px); font-family: var(--font-sans), system-ui, sans-serif; } .ds-lb-dialog { overflow: hidden; border-radius: 16px; border: 1px solid var(--hairline-strong, rgba(22, 48, 86, 0.22)); background-color: var(--surface-raised, #FFFFFF); color: var(--ink, #163056); } .ds-lb-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--hairline, rgba(22, 48, 86, 0.11)); padding: 12px 20px; } .ds-lb-titles { min-width: 0; } .ds-lb-title { font-family: var(--font-serif), Georgia, serif; font-size: 1rem; font-weight: 600; color: var(--ink, #163056); } .ds-lb-sub { font-size: 0.75rem; color: var(--muted, #475E78); margin-top: 2px; } .ds-lb-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; } .ds-lb-count, .ds-lb-hint { font-family: var(--font-mono), monospace; font-variant-numeric: tabular-nums; font-size: 0.75rem; color: var(--muted, #475E78); } .ds-lb-close { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--hairline, rgba(22, 48, 86, 0.11)); background: transparent; color: var(--ink, #163056); cursor: pointer; transition: background-color 180ms ease, transform 150ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-lb-close:hover { background-color: var(--surface, #E6EEF4); } .ds-lb-close:active, .ds-lb-nav:active { transform: scale(0.98); } .ds-lb-stage { position: relative; display: flex; align-items: center; justify-content: center; background-color: rgba(230, 238, 244, 0.7); padding: 20px 52px; } .ds-lb-frame { display: flex; align-items: center; gap: 8px; border-radius: 8px; border: 1px solid var(--hairline, rgba(22, 48, 86, 0.11)); background-color: #FFFFFF; padding: 28px 24px; font-size: 0.75rem; color: var(--muted, #475E78); } .ds-lb-nav { position: absolute; top: 50%; transform: translateY(-50%); display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 999px; border: 1px solid var(--hairline-strong, rgba(22, 48, 86, 0.22)); background-color: rgba(255, 255, 255, 0.95); color: var(--ink, #163056); cursor: pointer; } .ds-lb-nav:hover { background-color: #FFFFFF; } .ds-lb-prev { left: 12px; } .ds-lb-next { right: 12px; } .ds-lb-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; border-top: 1px solid var(--hairline, rgba(22, 48, 86, 0.11)); background-color: var(--surface-raised, #FFFFFF); padding: 12px 20px; font-size: 0.75rem; color: var(--muted, #475E78); }"
+    },
+    {
+      "name": "Sticky Monograph Navigation",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Sticky 95%-opaque quartz header visible from 1024px+ (wrapping cleanly at 1024px, unwrapped row at 1280px+) fitting 10 items (9 IntersectionObserver scrollspy anchors + 6px x 10px CV button) and a 2px reading progress hairline.",
+      "html": "<header class=\"ds-nav-bar\"><div class=\"ds-nav-inner\"><a href=\"#top\" class=\"ds-nav-brand\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 82 82\" fill=\"none\" aria-hidden=\"true\" class=\"ds-nav-logo\"><polygon points=\"48,8 66,24 62,68 42,72 34,28\" fill=\"#F8FAFC\" stroke=\"#0F766E\" stroke-width=\"4\"/><polygon points=\"28,22 46,32 43,72 20,70 14,38\" fill=\"#163056\"/><polygon points=\"44,44 58,50 54,72 40,70\" fill=\"#0F766E\"/></svg><span>M. Saidul Islam Ropak</span></a><nav class=\"ds-nav-links\"><a href=\"#about\" class=\"ds-nav-link ds-nav-link-active\">About</a><a href=\"#research\" class=\"ds-nav-link\">Research</a><a href=\"#publications\" class=\"ds-nav-link\">Publications</a><a href=\"#experience\" class=\"ds-nav-link\">Experience</a><a href=\"#education\" class=\"ds-nav-link\">Education</a><a href=\"#awards\" class=\"ds-nav-link\">Honors &amp; Awards</a><a href=\"#leadership\" class=\"ds-nav-link\">Academic &amp; community leadership</a><a href=\"#certifications\" class=\"ds-nav-link\">Training &amp; Certs</a><a href=\"#gallery\" class=\"ds-nav-link\">Gallery</a><a href=\"#cv\" class=\"ds-nav-cta\">CV</a></nav></div><div class=\"ds-nav-progress\" style=\"transform: scaleX(0.38);\"></div></header>",
+      "css": ".ds-nav-bar { position: sticky; top: 0; border-bottom: 1px solid var(--hairline, rgba(22, 48, 86, 0.11)); background-color: rgba(248, 250, 252, 0.95); backdrop-filter: blur(8px); font-family: var(--font-sans), system-ui, sans-serif; } .ds-nav-inner { max-width: 1152px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px; } .ds-nav-brand { display: flex; flex-shrink: 0; align-items: center; gap: 10px; font-size: 0.875rem; font-weight: 600; letter-spacing: -0.025em; color: var(--ink, #163056); text-decoration: none; transition: color 150ms ease; } .ds-nav-brand:hover { color: var(--accent, #0F766E); } .ds-nav-logo { transition: transform 300ms ease; } .ds-nav-brand:hover .ds-nav-logo { transform: scale(1.05); } .ds-nav-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 4px 8px; } .ds-nav-link { position: relative; padding: 4px 0; font-size: 0.75rem; font-weight: 500; white-space: nowrap; color: var(--muted, #475E78); text-decoration: none; text-underline-offset: 4px; transition: color 200ms ease; } .ds-nav-link:hover, .ds-nav-link-active { color: var(--ink, #163056); } .ds-nav-link-active::after { content: \"\"; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; border-radius: 999px; background-color: var(--accent, #0F766E); } .ds-nav-cta { display: inline-flex; flex-shrink: 0; align-items: center; border-radius: 8px; background-color: var(--accent, #0F766E); color: var(--accent-ink, #F8FAFC); padding: 6px 10px; font-size: 0.75rem; font-weight: 500; white-space: nowrap; text-decoration: none; transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease; } .ds-nav-cta:hover { background-color: var(--accent-hover, #0C5F59); } .ds-nav-cta:active { transform: scale(0.98); } .ds-nav-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; transform-origin: left; background-color: rgba(15, 118, 110, 0.85); pointer-events: none; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Azurite Monograph",
+    "overview": "This system frames a single-page Chemistry PhD and R&D portfolio pairing an editorial About-Me portrait hero, a 3D molecular conformer workbench paired directly with research interests, peer-reviewed publication monographs, regulated pharmaceutical R&D experience, academic education, and separate honors, leadership, training certifications, and gallery sections inside a quiet, light-first monograph. Cool quartz surfaces hold biographical narrative and hairline-divided parameter ledgers directly on the canvas without card-in-card clutter, while deep azurite ink structures the WebGL viewport, modals, and focal readouts.\n\nMotion and browser chrome follow a calibrated mineral cadence (`cubic-bezier(0.22, 1, 0.36, 1)` via `--ease-mineral`): root containers use `overflow-x: clip` to preserve sticky navigation without horizontal bleed, hero blocks rise in three staggered steps (420ms at 0ms, 70ms, and 140ms offsets), panel switches and modal frames settle over 280ms, expandable drawers use 300ms grid-row transitions, interactive buttons compress tactilely on press (`0.98` scale over 150ms), and scroll-activated section reveals preserve initial full opacity (`opacity: 1`) until scroll occurs. Text selection highlights in malachite teal, focus rings trace a 2px malachite outline with a 2px offset, links inherit a 4px underline offset, scrollbars narrow to 8px translucent azurite thumbs, and every animation, transition, hover transform, smooth scroll, and 3D molecular spin disables automatically under `prefers-reduced-motion: reduce`.",
+    "keyCharacteristics": [
+      "Light mineral canvas (#F8FAFC) stepped with mist feldspar (#E6EEF4) and pure quartz (#FFFFFF) on single-plane hairline ledgers instead of nested boxes or elevation shadows.",
+      "Single chromatic accent in malachite teal (#0F766E) reserved for primary CTAs, active scrollspy underlines, the reading progress hairline, active WebGL style switches, selected module borders, and modal proof triggers.",
+      "Three-voice academic typography pairing editorial serif headings (Source Serif 4), neutral sans prose (Public Sans) capped at 68ch, and tabular monospace data (JetBrains Mono) with a strict 12px minimum size floor.",
+      "Continuous nine-section single-page architecture linking About, Research, Publications, Experience, Education, Honors & Awards, Academic & community leadership, Training & Certs, and a non-duplicate 14-item visual Gallery via a ten-item sticky scrollspy header.",
+      "Verified real-world photography, graphical abstracts, and primary-source document scans across all 32 active rasters traced cleanly to `Supplementary documents/`."
+    ],
+    "rules": [
+      {
+        "name": "The Restraint-of-Teal Rule",
+        "body": "Reserve malachite teal (#0F766E) strictly for primary actions, active WebGL render-style controls, reading/section indicators, selected module borders, and inline verification triggers; use azurite ink (#163056) for molecule, media, publication, domain, and gallery filter toggles so secondary controls never compete with primary CTAs.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tonal Azurite Ink Rule",
+        "body": "Never use pure black (#000000) or neutral warm grays for text, UI icons, or borders; derive every ink, divider, and modal backdrop from the cool azurite hue family.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Measurement Rule",
+        "body": "Apply JetBrains Mono with tabular-nums only to quantitative measurements, chemical formulas, DOIs, dates, slide counters, contact chips, and code identifiers—never as decorative styling on prose headings, and never below 12px (`0.75rem`).",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Surfaces stay flat with zero box-shadow at rest and on hover, avoiding card-in-card wrappers in favor of hairline-divided ledgers; state transitions communicate strictly through tonal background shifts, hairline border changes, and calibrated `--ease-mineral` motion over 150ms–420ms.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Scoped Raster Provenance Rule",
+        "body": "Every raster asset shipped in `public/images/` must trace to a verified primary source document in `Supplementary documents/` rather than placeholder stock or generative imagery, using unclipped `object-contain` framing for document scans, banner strips, and graphics and `object-cover object-top` for human portraits.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do use JetBrains Mono with tabular numerals at 12px (`0.75rem`) or larger for chemical formulas, DOIs, overall degree GPAs, slide counters, contact emails (`ropak41432@gmail.com`), credential IDs, and dates.",
+      "Do keep `#gallery` strictly focused on non-duplicate ceremony, launch, conference plaque, and campus program photography while keeping formal certificate scans attached inline to `#awards` and `#certifications` modal triggers.",
+      "Do frame graphical abstracts, campus banner strips, and signed certificate scans with `object-contain` on `#FFFFFF` so signatures and seals never clip, and pair them with focus-trapped keyboard-accessible `MediaLightbox` inspection (`Escape`, `Tab`/`Shift+Tab`, `ArrowLeft`/`ArrowRight`, focus restoration).",
+      "Do gate all CSS transitions, `--ease-mineral` entrances, hover transforms, scroll reveals (keeping initial `opacity: 1`), and 3D WebGL spin behind `prefers-reduced-motion: reduce`, paired with `overflow-x: clip`, nine-section scrollspy navigation (`#about` through `#gallery`), Left/Right/Home/End roving focus, and uniform `1.6` icon strokes.",
+      "Do flatten multi-item research interests, awards, leadership roles, and competency grids onto single-plane `1px` hairline ledgers and trace every shipped image in `public/images/` to `Supplementary documents/`."
+    ],
+    "donts": [
+      "Don't add box shadows, drop shadows, gradient fills, or nested card-in-card wrappers onto containers or typography.",
+      "Don't place kickers or eyebrows above headings, drop UI label sizes below 12px (`0.75rem`), or hide scrolled sections at `opacity: 0` before user scroll.",
+      "Don't substitute pure black (#000000) or warm neutral grays for azurite ink (#163056) or muted slate (#475E78).",
+      "Don't crop signed certificates, graphical abstracts, or faces awkwardly—never apply `object-cover` to certificate scans or graphical abstracts, and never include unverified claims, per-course numeric grades, or synthetic photography.",
+      "Don't apply monospace styling to narrative headings, bio paragraphs, or decorative marketing labels."
+    ]
+  }
+}
