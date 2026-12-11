@@ -72,7 +72,7 @@ export const PROFILE = {
     linkedin: "https://www.linkedin.com/in/saidulislamropak/",
     researchgate: "https://www.researchgate.net/profile/M-Saidul-Islam-Ropak",
     scholar: "https://scholar.google.com/citations?view_op=search_authors&mauthors=M.+Saidul+Islam+Ropak",
-    github: "https://github.com/ropak41432",
+    github: "https://github.com/msiropak",
   },
   education: [
     {
