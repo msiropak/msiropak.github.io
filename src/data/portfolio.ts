@@ -674,6 +674,25 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
     caption: "Inter-club career seminar and reception featuring multiple invited alumni speakers.",
     isBannerStrip: true,
   },
+  {
+    id: "ev-bsc-farewell",
+    category: "Campus & Conference Programs",
+    title: "BSc (Hons.) 8th Batch Farewell Felicitation Crest",
+    issuer: "Department of Chemistry, MBSTU",
+    date: "2023",
+    src: "/images/evidence/bsc-farewell-felicitation.jpg",
+    caption: "Department of Chemistry farewell felicitation crest awarded to the 8th Batch (Session: 2017–18) at MBSTU.",
+    isBannerStrip: true,
+  },
+  {
+    id: "ev-bsc-project",
+    category: "Campus & Conference Programs",
+    title: "BSc (Hons.) Research Project Submission",
+    issuer: "Department of Chemistry, MBSTU",
+    date: "May 2023",
+    src: "/images/evidence/bsc-project-submission.jpg",
+    caption: "Presenting the 06-credit BSc (Hons.) Project Work Report with supervisor Dr. Md Abdur Rahaman at the Department of Chemistry, MBSTU.",
+  },
 ];
 
 export interface CvSkillRow {
