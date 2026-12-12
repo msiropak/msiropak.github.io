@@ -423,15 +423,30 @@ export const CERTIFICATIONS: CredentialItem[] = [
     ],
   },
   {
-    title: "Basic Programming with Python & EDGE ICT Training (60 Hours each)",
-    issuer: "EDGE Project, Bangladesh Computer Council / Dept. of ICT & CSE, MBSTU",
-    date: "May – Sep 2025",
-    detail: "Python programming (EDGE-DSTS-114-3531-00009) and Digital Skills Office Applications (EDGE-DSTS-127-2571-00022).",
-    credentialId: "EDGE-DSTS-114-3531-00009",
+    title: "Computer Fundamentals and Office Applications (MS Word, PowerPoint, Excel)",
+    issuer: "EDGE Project, Bangladesh Computer Council · Dept. of ICT, MBSTU",
+    date: "Sep 2025",
+    detail: "60-hour training under the Digital Skills4Students program (Aug–Nov 2024).",
+    credentialId: "EDGE-DSTS-127-2571-00022",
     proofImages: [
       {
         src: "/images/evidence/cert-edge-office.jpg",
-        caption: "EDGE Project / Bangladesh Computer Council Certificate — 60-hr Computer Fundamentals & Office Applications (EDGE-DSTS-127-2571-00022)",
+        caption:
+          "EDGE Project / Bangladesh Computer Council Certificate — Computer Fundamentals and Office Applications (EDGE-DSTS-127-2571-00022)",
+      },
+    ],
+  },
+  {
+    title: "Basic Programming with Python",
+    issuer: "EDGE Project, Bangladesh Computer Council · Dept. of CSE, MBSTU",
+    date: "May 2025",
+    detail: "60-hour Python programming training under the Digital Skills4Students program (Aug–Nov 2024).",
+    credentialId: "EDGE-DSTS-114-3531-00009",
+    proofImages: [
+      {
+        src: "/images/evidence/cert-edge-python.jpg",
+        caption:
+          "EDGE Project / Bangladesh Computer Council Certificate — Basic Programming with Python (EDGE-DSTS-114-3531-00009)",
       },
     ],
   },
@@ -449,18 +464,41 @@ export const CERTIFICATIONS: CredentialItem[] = [
     ],
   },
   {
-    title: "21st Century Employability Skills & Young Professional Smartification (100 hrs)",
-    issuer: "CKH Network / Wadhwani Foundation & Smartifier Academy",
-    date: "May – Aug 2020",
-    detail: "100-hour problem-solving & workplace simulation curriculum alongside YPS career readiness certification.",
+    title: "21st Century Employability Skills Development Course (HPGC Preliminary)",
+    issuer: "CKH Network & Wadhwani Foundation",
+    date: "Aug 2020",
+    detail:
+      "100-hour employability curriculum covering 8 workplace modules, 10 quizzes, and simulation assessments (Score: 78%).",
     proofImages: [
       {
         src: "/images/evidence/cert-ckh-employability.jpg",
-        caption: "CKH Network & Wadhwani Foundation 100-hr Employability Skills Certificate",
+        caption:
+          "CKH Network & Wadhwani Foundation Certificate of Achievement — 21st Century Employability Skills (27 Aug 2020)",
       },
+    ],
+  },
+  {
+    title: "Young Professional Smartification (Level 1 to 4)",
+    issuer: "Smartifier Training & Consultation",
+    date: "Aug 2020",
+    detail:
+      "Completed Levels 1–4 (May–Jul 2020): Job Readiness, Office Performance, Office Excellence, and 4IR Soft Skills (>75% in all assessments).",
+    proofImages: [
       {
         src: "/images/evidence/cert-yps-level1.jpg",
-        caption: "Smartifier Academy Young Professional Smartification (YPS Level 1) Certificate",
+        caption: "YPS Level 1: Job Readiness — Smartifier Academy (May 2020)",
+      },
+      {
+        src: "/images/evidence/cert-yps-level2.jpg",
+        caption: "YPS Level 2: Office Performance — Smartifier Academy (June 2020)",
+      },
+      {
+        src: "/images/evidence/cert-yps-level3.jpg",
+        caption: "YPS Level 3: Office Excellence — Smartifier Academy (July 2020)",
+      },
+      {
+        src: "/images/evidence/cert-yps-level4.jpg",
+        caption: "YPS Level 4: 4IR Soft Skills — Smartifier Academy (July 2020)",
       },
     ],
   },
