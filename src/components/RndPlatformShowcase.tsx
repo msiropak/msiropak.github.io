@@ -128,11 +128,16 @@ export function RndPlatformShowcase() {
         </div>
       </div>
 
-      {/* Evidence-backed Analytical & Technical Competencies */}
+      {/* Work Experience responsibilities */}
       <div className="mt-10">
-        <h3 className="mb-4 font-serif-display text-xl font-medium text-[var(--ink)]">
-          Instrumentation &amp; Evidence-Backed Competencies
-        </h3>
+        <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
+          <h3 className="font-serif-display text-xl font-medium text-[var(--ink)]">
+            Work Experience
+          </h3>
+          <span className="font-mono-data text-xs text-[var(--muted)]">
+            Executive, Analytical R&amp;D · The ACME Laboratories Ltd. · May 2025 – Present
+          </span>
+        </div>
 
         <div className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)] md:grid md:grid-cols-2 md:divide-y-0">
           {COMPETENCIES.map((comp, idx) => (
@@ -140,7 +145,7 @@ export function RndPlatformShowcase() {
               key={comp.title}
               className={`flex flex-col justify-between py-5 ${
                 idx % 2 === 0 ? "md:border-r md:border-[var(--hairline)] md:pr-6" : "md:pl-6"
-              } ${idx < 2 ? "md:border-b md:border-[var(--hairline)]" : ""}`}
+              }`}
             >
               <div>
                 <h4 className="text-base font-semibold text-[var(--ink)]">{comp.title}</h4>

@@ -279,25 +279,11 @@ export const COMPETENCIES: Competency[] = [
     tools: ["Waters HPLC", "Shimadzu HPLC", "Dionex HPLC", "UV-Vis", "FTIR", "GC-MS"],
   },
   {
-    category: "Physical & Materials Characterization",
-    title: "Solid-State, Surface & Particle Analysis",
-    evidence:
-      "Characterized magnetic nanocomposites, biosorbents, and pharmaceutical formulations across academic thesis publications and industrial R&D.",
-    tools: ["Powder XRD", "FE-SEM", "BET Surface Area", "VSM", "Malvern Laser Diffraction", "Nexopart Air Jet Sieve"],
-  },
-  {
     category: "Pharmaceutical Quality & Data Integrity",
     title: "GLP / cGMP Compliance & QMS Investigations",
     evidence:
       "Maintain data integrity across protocol-based studies, regulatory deficiency responses, and QMS workflows (LIR, CCR, CAPA, QRM).",
     tools: ["Dissolution Tester", "Karl Fischer Titrator", "ICH Q2", "GLP / cGMP", "CAPA / QRM"],
-  },
-  {
-    category: "Scientific Software, AI & Modeling",
-    title: "Python, Data Analytics & Molecular Modeling",
-    evidence:
-      "Co-launched ACME R&D Intelligence platform; completed 60-hr EDGE Python, Data Analyst Job Ready Bootcamp (Python, SQL, Power BI, Excel), CADD, and DMPK training.",
-    tools: ["Python", "SQL / PostgreSQL", "Power BI", "Gaussian", "PyRx & PyMOL", "Discovery Studio", "Origin"],
   },
 ];
 
