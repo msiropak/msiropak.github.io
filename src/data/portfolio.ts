@@ -92,7 +92,7 @@ export const PROFILE = {
       gpa: "3.65 / 4.00",
       rank: "",
       thesis:
-        "Modified Sugarcane Bagasse: A Potential Low-Cost Biosorbent for the Comparative Study of the Removal of Cationic and Anionic Dyes from Aquatic Environment",
+        "Modified Sugarcane Bagasse: A Potential Low-Cost Biosorbent for the Comparative Study of the Removal of Cationic and Anionic Dyes from Aquatic Environment (06-credit Project Work)",
       coursework: [],
     },
   ],
@@ -715,7 +715,7 @@ export const CV_DATA = {
       period: "May 2023 – Feb 2025",
       cgpa: "3.84 / 4.00 (NST Fellow)",
       thesis:
-        "A Green Approach to Wastewater Treatment: Fe3O4/Sugarcane Bagasse Magnetic Composite for Dye Adsorption",
+        "A Green Approach to Wastewater Treatment: Fe3O4/Sugarcane Bagasse Magnetic Composite for Dye Adsorption (12-credit MS Thesis)",
       highlights:
         "Hands-on characterization with FTIR, PXRD, FE-SEM, VSM, and BET; designed batch adsorption kinetics, equilibrium isotherms, and four-cycle NaOH regeneration studies.",
     },
@@ -725,7 +725,7 @@ export const CV_DATA = {
       period: "Feb 2018 – Dec 2023",
       cgpa: "3.65 / 4.00",
       thesis:
-        "Modified Sugarcane Bagasse: A Potential Low-Cost Biosorbent for the Comparative Study of the Removal of Cationic and Anionic Dyes from Aquatic Environment",
+        "Modified Sugarcane Bagasse: A Potential Low-Cost Biosorbent for the Comparative Study of the Removal of Cationic and Anionic Dyes from Aquatic Environment (06-credit Project Work)",
       highlights:
         "Conducted UV-Vis spectrophotometry and batch adsorption studies optimizing pH, temperature, dosage, and contact time for reproducibility.",
     },
