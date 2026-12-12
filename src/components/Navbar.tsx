@@ -20,7 +20,7 @@ const NAV_ITEMS = [
 
 export function Navbar() {
   const pathname = usePathname();
-  const isCvPage = pathname === "/cv";
+  const isCvPage = Boolean(pathname?.startsWith("/cv"));
   const [open, setOpen] = useState(false);
   const [activeId, setActiveId] = useState<string>(isCvPage ? "cv" : "about");
   const [scrollProgress, setScrollProgress] = useState<number>(0);
@@ -116,22 +116,26 @@ export function Navbar() {
         >
           {NAV_ITEMS.map((item) => {
             const isActive = !isCvPage && activeId === item.id;
-            const targetHref = isCvPage ? `/${item.href}` : item.href;
-            return (
-              <a
-                key={item.href}
-                href={targetHref}
-                className={`relative whitespace-nowrap py-1 text-xs font-medium transition-colors duration-200 ${
-                  isActive ? "text-[var(--ink)]" : "text-[var(--muted)] hover:text-[var(--ink)]"
+            const linkClass = `relative whitespace-nowrap py-1 text-xs font-medium transition-colors duration-200 ${
+              isActive ? "text-[var(--ink)]" : "text-[var(--muted)] hover:text-[var(--ink)]"
+            }`;
+            const underline = (
+              <span
+                aria-hidden="true"
+                className={`absolute inset-x-0 -bottom-0.5 h-[2px] origin-left rounded-full bg-[var(--accent)] transition-transform duration-300 ${
+                  isActive ? "scale-x-100" : "scale-x-0"
                 }`}
-              >
+              />
+            );
+            return isCvPage ? (
+              <Link key={item.href} href={`/${item.href}`} className={linkClass}>
                 {item.label}
-                <span
-                  aria-hidden="true"
-                  className={`absolute inset-x-0 -bottom-0.5 h-[2px] origin-left rounded-full bg-[var(--accent)] transition-transform duration-300 ${
-                    isActive ? "scale-x-100" : "scale-x-0"
-                  }`}
-                />
+                {underline}
+              </Link>
+            ) : (
+              <a key={item.href} href={item.href} className={linkClass}>
+                {item.label}
+                {underline}
               </a>
             );
           })}
@@ -174,16 +178,27 @@ export function Navbar() {
             className="border-t border-[var(--hairline)] bg-[var(--bg)] px-4 py-3"
           >
             <div className="flex flex-col gap-1">
-              {NAV_ITEMS.map((item) => (
-                <a
-                  key={item.href}
-                  href={isCvPage ? `/${item.href}` : item.href}
-                  onClick={() => setOpen(false)}
-                  className="rounded-lg px-3 py-2.5 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--surface)]"
-                >
-                  {item.label}
-                </a>
-              ))}
+              {NAV_ITEMS.map((item) =>
+                isCvPage ? (
+                  <Link
+                    key={item.href}
+                    href={`/${item.href}`}
+                    onClick={() => setOpen(false)}
+                    className="rounded-lg px-3 py-2.5 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--surface)]"
+                  >
+                    {item.label}
+                  </Link>
+                ) : (
+                  <a
+                    key={item.href}
+                    href={item.href}
+                    onClick={() => setOpen(false)}
+                    className="rounded-lg px-3 py-2.5 text-sm font-medium text-[var(--ink)] transition-colors hover:bg-[var(--surface)]"
+                  >
+                    {item.label}
+                  </a>
+                )
+              )}
               <Link
                 href="/cv"
                 onClick={() => setOpen(false)}

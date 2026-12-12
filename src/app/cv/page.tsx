@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ExternalLink, FileDown } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
-import { CopyEmailButton } from "@/components/CopyEmailButton";
 import { PrintButton } from "@/components/PrintButton";
 import {
   AWARDS,
@@ -49,61 +48,64 @@ export default function CvPage() {
           </div>
         </div>
 
-        {/* Page Intro (unboxed directly on quartz canvas, inspired by nikyadav002.github.io/cv) */}
-        <header className="mb-8 space-y-2.5">
+        {/* Centered Academic CV Header */}
+        <header className="mb-8 border-b border-[var(--hairline)] pb-6 text-center">
           <h1 className="font-serif-display text-3xl font-semibold tracking-tight text-[var(--ink)] sm:text-4xl">
-            Curriculum Vitae
+            {PROFILE.name}
           </h1>
-          <p className="max-w-[68ch] text-sm leading-relaxed text-[var(--muted)]">
-            <span className="font-semibold text-[var(--ink)]">{PROFILE.name}</span> —{" "}
-            {CV_DATA.summary}
-          </p>
+          <p className="mt-2 text-sm text-[var(--muted)]">{PROFILE.location}</p>
+          <p className="font-mono-data mt-0.5 text-xs text-[var(--muted)]">{PROFILE.phone}</p>
 
-          <div className="font-mono-data flex flex-wrap items-center gap-x-2.5 gap-y-1.5 pt-1 text-xs text-[var(--muted)]">
-            <span>{PROFILE.location}</span>
-            <span aria-hidden="true">·</span>
-            <CopyEmailButton email={PROFILE.email} />
-            <span aria-hidden="true">·</span>
-            <span>{PROFILE.phone}</span>
-            <span aria-hidden="true">·</span>
+          <div className="mt-3 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs">
+            <a
+              href={`mailto:${PROFILE.email}`}
+              className="text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
+            >
+              {PROFILE.email}
+            </a>
+            <span aria-hidden="true" className="text-[var(--hairline-strong)]">
+              |
+            </span>
             <a
               href={PROFILE.links.scholar}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-[var(--accent)] underline-offset-4 hover:underline"
+              className="text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
             >
-              <span>Google Scholar</span>
-              <ExternalLink className="h-3 w-3" strokeWidth={1.6} />
+              Google Scholar
             </a>
-            <span aria-hidden="true">·</span>
+            <span aria-hidden="true" className="text-[var(--hairline-strong)]">
+              |
+            </span>
             <a
               href={PROFILE.links.orcid}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-[var(--accent)] underline-offset-4 hover:underline"
+              className="text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
             >
-              <span>ORCID</span>
-              <ExternalLink className="h-3 w-3" strokeWidth={1.6} />
+              ORCID
             </a>
-            <span aria-hidden="true">·</span>
+            <span aria-hidden="true" className="text-[var(--hairline-strong)]">
+              |
+            </span>
             <a
               href={PROFILE.links.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-[var(--accent)] underline-offset-4 hover:underline"
+              className="text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
             >
-              <span>LinkedIn</span>
-              <ExternalLink className="h-3 w-3" strokeWidth={1.6} />
+              LinkedIn
             </a>
-            <span aria-hidden="true">·</span>
+            <span aria-hidden="true" className="text-[var(--hairline-strong)]">
+              |
+            </span>
             <a
               href={PROFILE.links.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-[var(--accent)] underline-offset-4 hover:underline"
+              className="text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
             >
-              <span>GitHub</span>
-              <ExternalLink className="h-3 w-3" strokeWidth={1.6} />
+              GitHub
             </a>
           </div>
         </header>
@@ -144,7 +146,6 @@ export default function CvPage() {
                     <span className="font-medium text-[var(--ink)]">Thesis / Project:</span>{" "}
                     {edu.thesis}
                   </p>
-                  <p className="text-xs leading-relaxed text-[var(--muted)]">{edu.highlights}</p>
                 </div>
               ))}
             </div>
