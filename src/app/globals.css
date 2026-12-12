@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 :root {
+  --font-serif: "Source Serif 4";
+  --font-sans: "Public Sans";
+  --font-mono: "JetBrains Mono";
   --bg: #F8FAFC;
   --surface: #E6EEF4;
   --surface-raised: #FFFFFF;
