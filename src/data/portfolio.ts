@@ -70,7 +70,7 @@ export const PROFILE = {
   cvPath: "/Md_Saidul_Islam_Ropak_CV.pdf",
   links: {
     linkedin: "https://www.linkedin.com/in/saidulislamropak/",
-    researchgate: "https://www.researchgate.net/profile/M-Saidul-Islam-Ropak",
+    orcid: "https://orcid.org/0009-0004-6460-0993",
     scholar: "https://scholar.google.com/citations?view_op=search_authors&mauthors=M.+Saidul+Islam+Ropak",
     github: "https://github.com/msiropak",
   },
@@ -276,14 +276,14 @@ export const COMPETENCIES: Competency[] = [
     title: "Regulated Analytical Method Validation (ICH Q2)",
     evidence:
       "Execute raw material and finished-product method validation, verification, and transfer for SRA market projects at The ACME Laboratories Ltd.",
-    tools: ["Waters HPLC", "Shimadzu HPLC", "Dionex HPLC", "UV-Vis", "FTIR", "GC-MS"],
+    tools: ["Waters HPLC", "Shimadzu HPLC", "Dionex HPLC", "UV-Vis", "GC-MS"],
   },
   {
     category: "Pharmaceutical Quality & Data Integrity",
     title: "GLP / cGMP Compliance & QMS Investigations",
     evidence:
       "Maintain data integrity across protocol-based studies, regulatory deficiency responses, and QMS workflows (LIR, CCR, CAPA, QRM).",
-    tools: ["Dissolution Tester", "Karl Fischer Titrator", "ICH Q2", "GLP / cGMP", "CAPA / QRM"],
+    tools: ["ICH Q2", "GLP / cGMP", "CAPA / QRM"],
   },
 ];
 

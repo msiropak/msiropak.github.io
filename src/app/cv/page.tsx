@@ -77,12 +77,12 @@ export default function CvPage() {
             </a>
             <span aria-hidden="true">·</span>
             <a
-              href={PROFILE.links.researchgate}
+              href={PROFILE.links.orcid}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 text-[var(--accent)] underline-offset-4 hover:underline"
             >
-              <span>ResearchGate</span>
+              <span>ORCID</span>
               <ExternalLink className="h-3 w-3" strokeWidth={1.6} />
             </a>
             <span aria-hidden="true">·</span>

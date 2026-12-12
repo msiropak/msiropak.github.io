@@ -50,12 +50,12 @@ export default function HomePage() {
                   <ExternalLink className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" strokeWidth={1.6} />
                 </a>
                 <a
-                  href={PROFILE.links.researchgate}
+                  href={PROFILE.links.orcid}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group inline-flex items-center gap-1 transition-colors hover:text-[var(--ink)]"
                 >
-                  <span>ResearchGate</span>
+                  <span>ORCID</span>
                   <ExternalLink className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" strokeWidth={1.6} />
                 </a>
                 <a
@@ -178,12 +178,12 @@ export default function HomePage() {
               Google Scholar
             </a>
             <a
-              href={PROFILE.links.researchgate}
+              href={PROFILE.links.orcid}
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-[var(--ink)]"
             >
-              ResearchGate
+              ORCID
             </a>
             <a
               href={PROFILE.links.linkedin}

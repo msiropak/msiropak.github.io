@@ -9,28 +9,19 @@ export function RndPlatformShowcase() {
           Experience
         </h2>
         <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">
-          Executive, Analytical Research &amp; Development at The ACME Laboratories Ltd. (May 2025 – Present), pairing regulated ICH Q2 method validation with digital R&amp;D platform engineering.
+          Executive, Analytical Research &amp; Development at The ACME Laboratories Ltd. (May 2025 – Present).
         </p>
       </div>
 
       {/* ACME R&D Intelligence Flagship Project */}
       <div className="mt-8 border-t border-[var(--hairline)] py-7">
         <div className="max-w-[78ch] space-y-3">
-          <div className="flex flex-wrap items-center gap-3">
-            <h3 className="font-serif-display text-xl font-semibold text-[var(--ink)]">
-              ACME R&amp;D Intelligence Platform
-            </h3>
-            <span className="inline-flex items-center rounded-md bg-[var(--surface)] px-2.5 py-1 text-xs font-medium text-[var(--accent)]">
-              Co-built &amp; launched
-            </span>
-          </div>
+          <h3 className="font-serif-display text-xl font-semibold text-[var(--ink)]">
+            ACME R&amp;D Intelligence Platform
+          </h3>
 
           <p className="text-sm leading-relaxed text-[var(--muted)]">
             Co-developed an internal web application unifying pharmaceutical literature synthesis, API/excipient compatibility assessment, biopharmaceutics modeling (PBBM/IVIVC), stability extrapolation, DoE optimization, and analytical USP column tools.
-          </p>
-
-          <p className="text-xs leading-relaxed text-[var(--muted)]">
-            Co-developed with Nazia Fairooz Alam and Mir Minhaz Uddin (mentored by Md Tayfuzzaman).
           </p>
         </div>
       </div>
@@ -46,7 +37,6 @@ export function RndPlatformShowcase() {
             >
               <div>
                 <h4 className="text-base font-semibold text-[var(--ink)]">{comp.title}</h4>
-                <div className="mt-0.5 text-xs font-medium text-[var(--accent)]">{comp.category}</div>
                 <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">{comp.evidence}</p>
               </div>
               <div className="mt-4 flex flex-wrap gap-1.5">
