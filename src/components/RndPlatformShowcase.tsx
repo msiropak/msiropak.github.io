@@ -2,7 +2,6 @@ import React from "react";
 import { COMPETENCIES } from "@/data/portfolio";
 
 interface ExperiencePillar {
-  index: string;
   title: string;
   description: string;
   tags: string[];
@@ -10,14 +9,12 @@ interface ExperiencePillar {
 
 const EXPERIENCE_PILLARS: ExperiencePillar[] = [
   {
-    index: "01",
     title: "ACME R&D Intelligence Platform",
     description:
-      "Co-developed an internal web application unifying pharmaceutical literature synthesis, API/excipient compatibility assessment, biopharmaceutics modeling (PBBM/IVIVC), stability extrapolation, DoE optimization, and analytical USP column tools.",
-    tags: ["API Compatibility", "PBBM / IVIVC", "Stability", "DoE", "USP Columns"],
+      "Co-developed an internal web application unifying pharmaceutical literature review, Drug/excipient compatibility assessment, biopharmaceutics modeling (PBBM/IVIVC), stability extrapolation, and DOE optimization.",
+    tags: ["RLD Characterization", "Drug Excipient Compatibility", "PBBM / IVIVC", "Stability", "DOE"],
   },
-  ...COMPETENCIES.map((comp, idx) => ({
-    index: String(idx + 2).padStart(2, "0"),
+  ...COMPETENCIES.map((comp) => ({
     title: comp.title,
     description: comp.evidence,
     tags: comp.tools,
@@ -55,9 +52,6 @@ export function RndPlatformShowcase() {
           {EXPERIENCE_PILLARS.map((pillar) => (
             <div key={pillar.title} className="flex flex-col justify-between gap-5 p-5 sm:p-6">
               <div className="space-y-2">
-                <div className="font-mono-data text-xs font-medium text-[var(--accent)]">
-                  {pillar.index}
-                </div>
                 <h4 className="text-sm font-semibold leading-snug text-[var(--ink)]">
                   {pillar.title}
                 </h4>

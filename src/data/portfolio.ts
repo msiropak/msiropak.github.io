@@ -273,17 +273,17 @@ export const RND_MODULES: RndModule[] = [
 export const COMPETENCIES: Competency[] = [
   {
     category: "Chromatography & Spectroscopy",
-    title: "Regulated Analytical Method Validation (ICH Q2)",
+    title: "Regulated Analytical Method Validation",
     evidence:
       "Execute raw material and finished-product method validation, verification, and transfer for SRA market projects at The ACME Laboratories Ltd.",
-    tools: ["Waters HPLC", "Shimadzu HPLC", "Dionex HPLC", "UV-Vis", "GC-MS"],
+    tools: ["HPLC", "UPLC", "UV-Vis", "XRD", "AAS", "GC"],
   },
   {
     category: "Pharmaceutical Quality & Data Integrity",
     title: "GLP / cGMP Compliance & QMS Investigations",
     evidence:
       "Maintain data integrity across protocol-based studies, regulatory deficiency responses, and QMS workflows (LIR, CCR, CAPA, QRM).",
-    tools: ["ICH Q2", "GLP / cGMP", "CAPA / QRM"],
+    tools: ["ICH Guidelines", "FDA", "WHO", "GLP / cGMP"],
   },
 ];
 
