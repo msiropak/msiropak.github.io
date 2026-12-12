@@ -384,6 +384,11 @@ export const CERTIFICATIONS: CredentialItem[] = [
         src: "/images/evidence/cert-data-analyst.jpg",
         caption: "Certificate of Achievement — Data Analyst Job Ready Bootcamp (ID: DS360DABC2624MSIR17)",
       },
+      {
+        src: "/images/evidence/cert-data-analyst-transcript.jpg",
+        caption:
+          "Official Transcript — Data Analyst Job Ready Bootcamp (Batch 2624: Excel, Power BI, SQL, Python)",
+      },
     ],
   },
   {
@@ -407,6 +412,11 @@ export const CERTIFICATIONS: CredentialItem[] = [
       {
         src: "/images/evidence/cert-tqm-acme.jpg",
         caption: "Certificate of Participation — Enhancing Productivity & Operational Excellence (TQM), July 2026",
+      },
+      {
+        src: "/images/evidence/cert-tqm-session.jpg",
+        caption:
+          "Workshop cohort — Enhancing Productivity & Operational Excellence (TQM), The ACME Laboratories Ltd. & Mind Works",
       },
     ],
   },
