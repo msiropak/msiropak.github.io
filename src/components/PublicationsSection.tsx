@@ -123,17 +123,6 @@ export function PublicationsSection() {
                       <p className="text-xs text-[var(--muted)]">{pub.authors}</p>
 
                       <p className="text-sm leading-relaxed text-[var(--ink)]/90">{pub.summary}</p>
-
-                      <div className="flex flex-wrap gap-1.5 pt-1">
-                        {pub.metrics.map((m) => (
-                          <span
-                            key={m}
-                            className="font-mono-data rounded-md border border-[var(--hairline)] bg-[var(--surface-raised)] px-2.5 py-0.5 text-xs text-[var(--ink)]"
-                          >
-                            {m}
-                          </span>
-                        ))}
-                      </div>
                     </div>
 
                     <div className="flex shrink-0 flex-wrap items-center gap-2 lg:pt-1">
