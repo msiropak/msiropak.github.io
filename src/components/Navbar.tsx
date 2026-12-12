@@ -15,7 +15,7 @@ const NAV_ITEMS = [
   { href: "#awards", id: "awards", label: "Honors & Awards" },
   { href: "#leadership", id: "leadership", label: "Leadership" },
   { href: "#certifications", id: "certifications", label: "Training & Certifications" },
-  { href: "#highlights", id: "highlights", label: "Highlights" },
+  { href: "#gallery", id: "gallery", label: "Gallery" },
 ];
 
 export function Navbar() {

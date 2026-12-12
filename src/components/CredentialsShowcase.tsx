@@ -98,8 +98,10 @@ type GalleryCategory = "All" | EvidenceEntry["category"];
 
 const GALLERY_CATEGORIES: { id: GalleryCategory; label: string }[] = [
   { id: "All", label: `All (${EVIDENCE_GALLERY.length})` },
-  { id: "ACME Awards & Launches", label: "ACME Awards & Launches" },
-  { id: "Campus & Conference Programs", label: "Campus & Conference Programs" },
+  { id: "ACME R&D Intelligence", label: "ACME R&D Intelligence" },
+  { id: "ACME Star Performer", label: "ACME Star Performer" },
+  { id: "ACME Unparallel", label: "ACME Unparallel" },
+  { id: "Campus and Conference Programs", label: "Campus and Conference Programs" },
 ];
 
 export function CredentialsShowcase() {
@@ -138,7 +140,7 @@ export function CredentialsShowcase() {
 
   function openGalleryAt(idx: number) {
     setLightboxState({
-      heading: category === "All" ? "Highlights" : category,
+      heading: category === "All" ? "Gallery" : category,
       slides: visibleGallery.map((entry) => ({
         src: entry.src,
         caption: entry.caption,
@@ -321,14 +323,14 @@ export function CredentialsShowcase() {
         </div>
       </section>
 
-      {/* SECTION: Highlights (ceremonies, launch milestones, conference plaques & campus programs) */}
-      <section id="highlights" className="scroll-mt-20 border-t border-[var(--hairline)] py-11 sm:py-16">
+      {/* SECTION: Gallery (ceremonies, launch milestones, conference plaques & campus programs) */}
+      <section id="gallery" className="scroll-mt-20 border-t border-[var(--hairline)] py-11 sm:py-16">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
           <h2 className="font-serif-display text-2xl font-semibold text-[var(--ink)] sm:text-3xl">
-            Highlights
+            Gallery
           </h2>
 
-          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter highlights">
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter gallery">
             {GALLERY_CATEGORIES.map((cat) => {
               const active = category === cat.id;
               return (

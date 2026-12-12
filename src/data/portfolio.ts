@@ -24,7 +24,11 @@ export interface ProofMedia {
 
 export interface EvidenceEntry {
   id: string;
-  category: "ACME Awards & Launches" | "Campus & Conference Programs";
+  category:
+    | "ACME R&D Intelligence"
+    | "ACME Star Performer"
+    | "ACME Unparallel"
+    | "Campus and Conference Programs";
   title: string;
   issuer: string;
   date: string;
@@ -560,7 +564,7 @@ export const LEADERSHIP: LeadershipItem[] = [
 export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   {
     id: "ev-star-stage",
-    category: "ACME Awards & Launches",
+    category: "ACME Star Performer",
     title: "Q3 2026 Star Performer Award Ceremony",
     issuer: "The ACME Laboratories Ltd.",
     date: "Nov 2026",
@@ -569,7 +573,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-star-mentor",
-    category: "ACME Awards & Launches",
+    category: "ACME Star Performer",
     title: "R&D Division Recognition with Senior Colleague",
     issuer: "The ACME Laboratories Ltd. (R&D Division)",
     date: "Nov 2026",
@@ -578,7 +582,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-acme-platform",
-    category: "ACME Awards & Launches",
+    category: "ACME R&D Intelligence",
     title: "ACME R&D Intelligence — Platform UI Overview",
     issuer: "The ACME Laboratories Ltd.",
     date: "2026",
@@ -589,7 +593,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-acme-stage",
-    category: "ACME Awards & Launches",
+    category: "ACME R&D Intelligence",
     title: "ACME R&D Intelligence — Live Stage Presentation",
     issuer: "The ACME Laboratories Ltd.",
     date: "2026",
@@ -598,7 +602,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-acme-team",
-    category: "ACME Awards & Launches",
+    category: "ACME R&D Intelligence",
     title: "ACME R&D Intelligence Go-Live Launch Team",
     issuer: "The ACME Laboratories Ltd.",
     date: "2026",
@@ -607,7 +611,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-acme-audience",
-    category: "ACME Awards & Launches",
+    category: "ACME R&D Intelligence",
     title: "R&D Intelligence Launch Auditorium Briefing",
     issuer: "The ACME Laboratories Ltd.",
     date: "2026",
@@ -616,7 +620,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-unparallel-stage",
-    category: "ACME Awards & Launches",
+    category: "ACME Unparallel",
     title: "Unparallel Performer Ceremony (Jan–Apr 2026)",
     issuer: "The ACME Laboratories Ltd. (ARD)",
     date: "May 2026",
@@ -625,7 +629,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-unparallel-manager",
-    category: "ACME Awards & Launches",
+    category: "ACME Unparallel",
     title: "Unparallel Performer Award Presentation in ARD",
     issuer: "The ACME Laboratories Ltd. (ARD)",
     date: "May 2026",
@@ -634,7 +638,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-unparallel-lab",
-    category: "ACME Awards & Launches",
+    category: "ACME Unparallel",
     title: "Analytical R&D Laboratory Team Celebration",
     issuer: "The ACME Laboratories Ltd. (ARD Lab)",
     date: "May 2026",
@@ -643,7 +647,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-unparallel-solo",
-    category: "ACME Awards & Launches",
+    category: "ACME Unparallel",
     title: "Unparallel Performer Trophy Portrait",
     issuer: "The ACME Laboratories Ltd. (ARD)",
     date: "May 2026",
@@ -652,7 +656,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-prog-orientation",
-    category: "Campus & Conference Programs",
+    category: "Campus and Conference Programs",
     title: "MBSTUCC Orientation & Farewell Ceremony (~150 Students)",
     issuer: "MBSTU Career Club",
     date: "Sep 2023",
@@ -662,7 +666,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-prog-ppt",
-    category: "Campus & Conference Programs",
+    category: "Campus and Conference Programs",
     title: "PowerPoint Presentation Skills Workshop (~80 Students)",
     issuer: "MBSTU Career Club",
     date: "Oct 2023",
@@ -672,7 +676,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-prog-bcs",
-    category: "Campus & Conference Programs",
+    category: "Campus and Conference Programs",
     title: "41st BCS Cadre Reception & Career Seminar (~200 Students)",
     issuer: "MBSTU Career Club",
     date: "Oct 2023",
@@ -682,7 +686,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-bsc-farewell",
-    category: "Campus & Conference Programs",
+    category: "Campus and Conference Programs",
     title: "BSc (Hons.) 8th Batch Farewell Felicitation Crest",
     issuer: "Department of Chemistry, MBSTU",
     date: "2023",
@@ -692,7 +696,7 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
   },
   {
     id: "ev-bsc-project",
-    category: "Campus & Conference Programs",
+    category: "Campus and Conference Programs",
     title: "BSc (Hons.) Research Project Submission",
     issuer: "Department of Chemistry, MBSTU",
     date: "May 2023",
