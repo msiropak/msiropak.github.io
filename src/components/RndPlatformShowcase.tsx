@@ -12,7 +12,18 @@ const EXPERIENCE_PILLARS: ExperiencePillar[] = [
     title: "ACME R&D Intelligence Platform",
     description:
       "Co-developed an internal web application unifying pharmaceutical literature review, Drug/excipient compatibility assessment, biopharmaceutics modeling (PBBM/IVIVC), stability extrapolation, and DOE optimization.",
-    tags: ["RLD Characterization", "Drug Excipient Compatibility", "PBBM / IVIVC", "Stability", "DOE"],
+    tags: [
+      "Python",
+      "Django",
+      "TypeScript",
+      "React",
+      "JavaScript",
+      "HTML / CSS",
+      "Tailwind",
+      "Vite",
+      "PostgreSQL",
+      "Render",
+    ],
   },
   ...COMPETENCIES.map((comp) => ({
     title: comp.title,
