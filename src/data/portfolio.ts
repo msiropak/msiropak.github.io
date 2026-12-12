@@ -577,6 +577,17 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
     caption: "Holding the Star Performer Q3 2026 award beneath the Research & Development Division sign.",
   },
   {
+    id: "ev-acme-platform",
+    category: "ACME Awards & Launches",
+    title: "ACME R&D Intelligence — Platform UI Overview",
+    issuer: "The ACME Laboratories Ltd.",
+    date: "2026",
+    src: "/images/acme-rnd-intelligence.jpg",
+    caption:
+      "Launch module directory spanning literature review, RLD/API profiling, drug-excipient compatibility, PBBM, IVIVC, stability extrapolation, DoE, USP columns, and scale-up tools. Proprietary company datasets remain private.",
+    isBannerStrip: true,
+  },
+  {
     id: "ev-acme-stage",
     category: "ACME Awards & Launches",
     title: "ACME R&D Intelligence — Live Stage Presentation",
