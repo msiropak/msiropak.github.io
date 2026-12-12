@@ -77,7 +77,7 @@ export const PROFILE = {
   education: [
     {
       degree: "Master of Science (MS) in Chemistry",
-      institution: "Mawlana Bhashani Science and Technology University (MBSTU), Tangail",
+      institution: "Mawlana Bhashani Science and Technology University, Tangail-1902, Bangladesh",
       period: "May 2023 – Feb 2025",
       gpa: "3.84 / 4.00",
       rank: "",
@@ -87,7 +87,7 @@ export const PROFILE = {
     },
     {
       degree: "Bachelor of Science (BSc Hons.) in Chemistry",
-      institution: "Mawlana Bhashani Science and Technology University (MBSTU), Tangail",
+      institution: "Mawlana Bhashani Science and Technology University, Tangail-1902, Bangladesh",
       period: "Feb 2018 – Dec 2023",
       gpa: "3.65 / 4.00",
       rank: "",
@@ -575,6 +575,15 @@ export const EVIDENCE_GALLERY: EvidenceEntry[] = [
     date: "Nov 2026",
     src: "/images/evidence/star-performer-mentor.jpg",
     caption: "Holding the Star Performer Q3 2026 award beneath the Research & Development Division sign.",
+  },
+  {
+    id: "ev-acme-stage",
+    category: "ACME Awards & Launches",
+    title: "ACME R&D Intelligence — Live Stage Presentation",
+    issuer: "The ACME Laboratories Ltd.",
+    date: "2026",
+    src: "/images/saidul-ropak-presentation.jpg",
+    caption: "Presenting the Drug-Excipient Compatibility and chemical risk screening module live during the official R&D Directorate Web App Go-Live Celebration.",
   },
   {
     id: "ev-acme-team",
