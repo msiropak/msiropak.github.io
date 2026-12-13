@@ -16,8 +16,17 @@ import {
 export const metadata: Metadata = {
   title: `Curriculum Vitae — ${PROFILE.name}`,
   description:
-    "Academic and R&D Curriculum Vitae of Md. Saidul Islam Ropak covering Education, Research Interests, Work Experience, Publications, Honors & Awards, Skills, Training, Leadership, and References.",
+    "Academic and R&D Curriculum Vitae of Md. Saidul Islam Ropak covering Education, Research Interests, Work Experience, Publications, Honors & Awards, Skills, Training, and Leadership.",
 };
+
+const CV_EXCLUDED_LEADERSHIP_ROLES = new Set(["Program Volunteer"]);
+
+const CV_EXCLUDED_CERTIFICATION_TITLES = new Set([
+  "PowerPoint Mastery with AI — From Basic to Pro",
+  "Computer Fundamentals and Office Applications (MS Word, PowerPoint, Excel)",
+  "21st Century Employability Skills Development Course (HPGC Preliminary)",
+  "Young Professional Smartification (Level 1 to 4)",
+]);
 
 export default function CvPage() {
   return (
@@ -54,7 +63,6 @@ export default function CvPage() {
             {PROFILE.name}
           </h1>
           <p className="mt-2 text-sm text-[var(--muted)]">{PROFILE.location}</p>
-          <p className="font-mono-data mt-0.5 text-xs text-[var(--muted)]">{PROFILE.phone}</p>
 
           <div className="mt-3 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs">
             <a
@@ -261,7 +269,7 @@ export default function CvPage() {
               Leadership
             </h2>
             <div className="space-y-3.5">
-              {LEADERSHIP.map((item) => (
+              {LEADERSHIP.filter((item) => !CV_EXCLUDED_LEADERSHIP_ROLES.has(item.role)).map((item) => (
                 <div key={item.role + item.org} className="space-y-0.5">
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <h3 className="text-sm font-semibold text-[var(--ink)]">
@@ -283,7 +291,7 @@ export default function CvPage() {
               Training &amp; Certifications
             </h2>
             <div className="space-y-3.5">
-              {CERTIFICATIONS.map((cert) => (
+              {CERTIFICATIONS.filter((cert) => !CV_EXCLUDED_CERTIFICATION_TITLES.has(cert.title)).map((cert) => (
                 <div key={cert.title} className="space-y-0.5">
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <h3 className="text-sm font-semibold text-[var(--ink)]">{cert.title}</h3>
@@ -292,33 +300,6 @@ export default function CvPage() {
                   <p className="text-xs text-[var(--muted)]">
                     {cert.issuer}
                     {cert.credentialId ? ` · ID: ${cert.credentialId}` : ""} — {cert.detail}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          {/* References */}
-          <section className="rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
-            <h2 className="font-mono-data mb-4 text-xs font-semibold uppercase tracking-[0.13em] text-[var(--accent)]">
-              Academic References
-            </h2>
-            <div className="grid gap-5 sm:grid-cols-2">
-              {CV_DATA.references.map((ref) => (
-                <div key={ref.email} className="space-y-0.5">
-                  <h3 className="text-sm font-semibold text-[var(--ink)]">{ref.name}</h3>
-                  <p className="text-xs text-[var(--muted)]">
-                    {ref.title}, {ref.department}
-                  </p>
-                  <p className="text-xs text-[var(--muted)]">{ref.institution}</p>
-                  <p className="font-mono-data pt-1 text-xs text-[var(--muted)]">
-                    {ref.phone} ·{" "}
-                    <a
-                      href={`mailto:${ref.email}`}
-                      className="text-[var(--accent)] underline-offset-4 hover:underline"
-                    >
-                      {ref.email}
-                    </a>
                   </p>
                 </div>
               ))}
