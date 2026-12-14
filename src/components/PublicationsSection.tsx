@@ -49,7 +49,7 @@ export function PublicationsSection() {
                 type="button"
                 aria-pressed={active}
                 onClick={() => setFilter(btn.id as FilterMode)}
-                className={`btn-tactile cursor-pointer rounded-lg px-3 py-1.5 text-xs font-medium ${
+                className={`btn-tactile pill-interactive cursor-pointer rounded-lg px-3 py-1.5 text-xs font-medium ${
                   active
                     ? "bg-[var(--ink)] text-[var(--accent-ink)]"
                     : "bg-[var(--surface)] text-[var(--ink)] hover:bg-[#D8E5F0]"
@@ -69,7 +69,7 @@ export function PublicationsSection() {
           return (
             <article
               key={pub.id}
-              className="animate-panel py-6 transition-colors duration-200 first:pt-5 last:pb-5 hover:bg-[var(--surface)]/25"
+              className="stagger-item animate-panel py-6 transition-colors duration-200 first:pt-5 last:pb-5 hover:bg-[var(--surface)]/25"
             >
               <div
                 className={
@@ -84,7 +84,7 @@ export function PublicationsSection() {
                     type="button"
                     onClick={() => setLightboxPub(pub)}
                     aria-label={`Inspect figure: ${pub.figureLabel ?? "Figure"} for ${pub.title}`}
-                    className="btn-tactile group flex w-full cursor-zoom-in flex-col overflow-hidden rounded-xl border border-[var(--hairline-strong)] bg-white text-left transition-colors hover:border-[var(--accent)]"
+                    className="btn-tactile card-interactive group flex w-full cursor-zoom-in flex-col overflow-hidden rounded-xl border border-[var(--hairline-strong)] bg-white text-left"
                   >
                     <div className="relative aspect-[16/10] w-full overflow-hidden bg-white p-1.5">
                       <img
@@ -164,7 +164,7 @@ export function PublicationsSection() {
                           >
                             {isCopied ? (
                               <>
-                                <Check className="h-3.5 w-3.5" strokeWidth={1.6} />
+                                <Check className="animate-pop h-3.5 w-3.5" strokeWidth={1.6} />
                                 <span>Copied</span>
                               </>
                             ) : (

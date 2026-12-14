@@ -30,6 +30,7 @@ export function ScrollReveal({ children, className }: ScrollRevealProps) {
         for (const entry of entries) {
           if (entry.isIntersecting && hasScrolled && !revealed) {
             revealed = true;
+            el.setAttribute("data-revealed", "true");
             el.animate(
               [
                 { opacity: 0.25, transform: "translateY(14px)" },

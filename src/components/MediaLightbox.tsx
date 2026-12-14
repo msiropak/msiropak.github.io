@@ -79,7 +79,7 @@ export function MediaLightbox({
       aria-modal="true"
       aria-label={heading ?? current.title ?? "Document and figure viewer"}
       onClick={onClose}
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#0F223F]/88 p-4 backdrop-blur-sm sm:p-6"
+      className="animate-backdrop fixed inset-0 z-50 flex items-center justify-center bg-[#0F223F]/88 p-4 backdrop-blur-sm sm:p-6"
     >
       <div
         ref={dialogRef}
@@ -121,7 +121,7 @@ export function MediaLightbox({
             key={current.src}
             src={current.src}
             alt={current.caption}
-            className="max-h-[68vh] w-auto max-w-full rounded-lg border border-[var(--hairline)] bg-white object-contain"
+            className="animate-panel max-h-[68vh] w-auto max-w-full rounded-lg border border-[var(--hairline)] bg-white object-contain"
           />
 
           {hasMultiple ? (
@@ -130,17 +130,23 @@ export function MediaLightbox({
                 type="button"
                 onClick={() => setIndex((i) => (i - 1 + slides.length) % slides.length)}
                 aria-label="Previous image"
-                className="btn-tactile absolute left-3 top-1/2 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[var(--hairline-strong)] bg-[var(--surface-raised)]/95 text-[var(--ink)] hover:bg-white"
+                className="btn-tactile group absolute left-3 top-1/2 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[var(--hairline-strong)] bg-[var(--surface-raised)]/95 text-[var(--ink)] hover:bg-white"
               >
-                <ChevronLeft className="h-4 w-4" strokeWidth={1.6} />
+                <ChevronLeft
+                  className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-0.5"
+                  strokeWidth={1.6}
+                />
               </button>
               <button
                 type="button"
                 onClick={() => setIndex((i) => (i + 1) % slides.length)}
                 aria-label="Next image"
-                className="btn-tactile absolute right-3 top-1/2 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[var(--hairline-strong)] bg-[var(--surface-raised)]/95 text-[var(--ink)] hover:bg-white"
+                className="btn-tactile group absolute right-3 top-1/2 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[var(--hairline-strong)] bg-[var(--surface-raised)]/95 text-[var(--ink)] hover:bg-white"
               >
-                <ChevronRight className="h-4 w-4" strokeWidth={1.6} />
+                <ChevronRight
+                  className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5"
+                  strokeWidth={1.6}
+                />
               </button>
             </>
           ) : null}

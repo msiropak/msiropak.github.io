@@ -7,6 +7,7 @@ import { RndPlatformShowcase } from "@/components/RndPlatformShowcase";
 import { CredentialsShowcase } from "@/components/CredentialsShowcase";
 import { CopyEmailButton } from "@/components/CopyEmailButton";
 import { ScrollReveal } from "@/components/ScrollReveal";
+import { BackToTopButton } from "@/components/BackToTopButton";
 import { PROFILE } from "@/data/portfolio";
 
 export default function HomePage() {
@@ -82,7 +83,7 @@ export default function HomePage() {
 
             {/* Right column: Prominent Formal Studio Portrait */}
             <div className="hero-rise-2 order-first flex flex-col items-center lg:order-last lg:col-span-5">
-              <div className="h-52 w-52 overflow-hidden rounded-full border border-[var(--hairline-strong)] bg-white p-1.5 sm:h-64 sm:w-64 lg:h-72 lg:w-72">
+              <div className="h-52 w-52 overflow-hidden rounded-full border border-[var(--hairline-strong)] bg-white p-1.5 shadow-sm transition-all duration-500 ease-out hover:border-[var(--accent)]/45 hover:shadow-md sm:h-64 sm:w-64 lg:h-72 lg:w-72">
                 <div className="h-full w-full overflow-hidden rounded-full bg-white">
                   <img
                     src="/images/saidul-ropak-portrait.jpg"
@@ -119,7 +120,7 @@ export default function HomePage() {
               Education
             </h2>
 
-            <div className="mt-6 rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
+            <div className="card-interactive mt-6 rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
               <div className="grid gap-6 divide-y divide-[var(--hairline)] md:grid-cols-2 md:divide-x md:divide-y-0">
                 {PROFILE.education.map((edu, idx) => (
                   <div
@@ -154,6 +155,8 @@ export default function HomePage() {
           <CredentialsShowcase />
         </ScrollReveal>
       </main>
+
+      <BackToTopButton />
 
       {/* Quiet Academic Footer */}
       <footer className="border-t border-[var(--hairline)] bg-[var(--surface)]/55 py-8 sm:py-10">

@@ -28,7 +28,7 @@ export function RndPlatformShowcase() {
         Experience
       </h2>
 
-      <div className="mt-6 overflow-hidden rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)]">
+      <div className="card-interactive mt-6 overflow-hidden rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)]">
         {/* Unified role header tying all three pillars to The ACME Laboratories Ltd. */}
         <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5 border-b border-[var(--hairline)] bg-[var(--surface)]/50 px-5 py-4 sm:px-6">
           <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
@@ -50,7 +50,10 @@ export function RndPlatformShowcase() {
         {/* Equal 3-column grid so all three Experience points share the same typography and rhythm */}
         <div className="grid divide-y divide-[var(--hairline)] lg:grid-cols-3 lg:divide-x lg:divide-y-0">
           {EXPERIENCE_PILLARS.map((pillar) => (
-            <div key={pillar.title} className="flex flex-col justify-between gap-5 p-5 sm:p-6">
+            <div
+              key={pillar.title}
+              className="stagger-item flex flex-col justify-between gap-5 p-5 transition-colors duration-200 hover:bg-[var(--surface)]/25 sm:p-6"
+            >
               <div className="space-y-2">
                 <h4 className="text-sm font-semibold leading-snug text-[var(--ink)]">
                   {pillar.title}
@@ -64,7 +67,7 @@ export function RndPlatformShowcase() {
                 {pillar.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="font-mono-data rounded-md bg-[var(--surface)] px-2 py-0.5 text-xs text-[var(--ink)]"
+                    className="font-mono-data pill-interactive rounded-md bg-[var(--surface)] px-2 py-0.5 text-xs text-[var(--ink)] hover:bg-[#D8E5F0]"
                   >
                     {tag}
                   </span>

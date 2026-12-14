@@ -31,10 +31,10 @@ export function ResearchWorkbenchSection() {
                   type="button"
                   onClick={() => setSelectedMolId(linkedMol.id)}
                   aria-pressed={isSelected}
-                  className={`block w-full cursor-pointer px-3 py-4 text-left transition-colors duration-200 ${
+                  className={`pill-interactive block w-full cursor-pointer border-l-2 px-3 py-4 text-left ${
                     isSelected
-                      ? "bg-[var(--surface)]/75"
-                      : "hover:bg-[var(--surface)]/35"
+                      ? "border-[var(--accent)] bg-[var(--surface)]/80"
+                      : "border-transparent hover:border-[var(--accent)]/40 hover:bg-[var(--surface)]/35"
                   }`}
                 >
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -59,7 +59,7 @@ export function ResearchWorkbenchSection() {
         </div>
 
         <div className="min-w-0 lg:col-span-6">
-          <div className="rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-4 sm:p-5">
+          <div className="card-interactive rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-4 sm:p-5">
             <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-[var(--hairline)] pb-2.5">
               <span className="text-xs font-semibold text-[var(--ink)]">
                 Interactive 3D Molecular Workbench

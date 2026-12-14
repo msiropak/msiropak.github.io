@@ -35,7 +35,7 @@ function ProofPreviewCard({
   if (!currentMedia) return null;
 
   return (
-    <div className="group flex w-full max-w-[220px] flex-col overflow-hidden rounded-xl border border-[var(--hairline-strong)] bg-white transition-colors hover:border-[var(--accent)] sm:max-w-none">
+    <div className="card-interactive group flex w-full max-w-[220px] flex-col overflow-hidden rounded-xl border border-[var(--hairline-strong)] bg-white sm:max-w-none">
       <button
         type="button"
         onClick={onInspect}
@@ -339,7 +339,7 @@ export function CredentialsShowcase() {
                   type="button"
                   aria-pressed={active}
                   onClick={() => setCategory(cat.id)}
-                  className={`btn-tactile cursor-pointer rounded-lg px-3 py-1.5 text-xs font-medium ${
+                  className={`btn-tactile pill-interactive cursor-pointer rounded-lg px-3 py-1.5 text-xs font-medium ${
                     active
                       ? "bg-[var(--ink)] text-[var(--accent-ink)]"
                       : "bg-[var(--surface)] text-[var(--ink)] hover:bg-[#D8E5F0]"
@@ -358,7 +358,7 @@ export function CredentialsShowcase() {
               key={entry.id}
               type="button"
               onClick={() => openGalleryAt(idx)}
-              className="btn-tactile animate-panel group flex cursor-zoom-in flex-col overflow-hidden rounded-xl border border-[var(--hairline)] bg-[var(--surface-raised)] text-left transition-all duration-200 hover:-translate-y-0.5 hover:border-[var(--accent)] motion-reduce:hover:translate-y-0"
+              className="btn-tactile card-interactive stagger-item animate-panel group flex cursor-zoom-in flex-col overflow-hidden rounded-xl border border-[var(--hairline)] bg-[var(--surface-raised)] text-left"
             >
               <div
                 className={`aspect-[4/3] w-full overflow-hidden border-b border-[var(--hairline)] ${

@@ -24,7 +24,7 @@ export function CopyEmailButton({ email }: { email: string }) {
     >
       {copied ? (
         <>
-          <Check className="h-3.5 w-3.5 text-[var(--accent)]" strokeWidth={1.6} />
+          <Check className="animate-pop h-3.5 w-3.5 text-[var(--accent)]" strokeWidth={1.6} />
           <span>Email copied</span>
         </>
       ) : (

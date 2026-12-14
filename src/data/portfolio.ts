@@ -723,7 +723,30 @@ export const CV_DATA = {
   summary:
     "Analytical R&D Executive at The ACME Laboratories Ltd. and MS in Chemistry graduate specializing in ICH Q2 method validation, GLP/cGMP quality systems, AI-driven scientific software, and porous nanocomposite research.",
   researchSummary:
-    "Porous materials, biopolymer-based aerogels, functional nanocomposites and water-stable Metal-Organic Frameworks (ZIF-8, Fe/Cr/Zr/Ti-MOFs) for water treatment and photocatalysis, green synthesis of metal/metal-oxide nanoparticles, cellulose/nanocellulose extraction from bio-waste, and Python QSAR/ADMET & molecular modeling for drug discovery.",
+    "Porous Materials & Water-Stable MOFs · Biopolymer Aerogels & Bio-Waste Nanocellulose · Functional Nanocomposites & Photocatalysis · Machine Learning for QSAR/ADMET & Materials Screening",
+  researchExperience: [
+    {
+      role: "Graduate Researcher (MS Thesis), Dept. of Chemistry, MBSTU",
+      period: "May 2023 – Feb 2025",
+      bullets: [
+        "Synthesized Fe3O4/sugarcane bagasse magnetic nanocomposites via co-precipitation and characterized structure/morphology using PXRD, FT-IR, FE-SEM, VSM, BET, and pHpzc.",
+        "Designed batch adsorption kinetic, isotherm, thermodynamic, and 4-cycle NaOH regeneration studies (93.6% RhB removal); authored first-author Elsevier Q1 manuscript.",
+      ],
+    },
+    {
+      role: "Undergraduate Researcher (BSc Project), Dept. of Chemistry, MBSTU",
+      period: "Completed Dec 2023",
+      bullets: [
+        "Executed UV-Vis spectrophotometry and batch adsorption experiments comparing cationic and anionic dye uptake across pH, dosage, temperature, and contact time.",
+        "Co-investigated agricultural waste biosorbents (bagasse, rice husk, tea waste, fruit peels) for dye and heavy-metal (Pb(II), Cu(II), Cr) removal, resulting in two peer-reviewed papers.",
+      ],
+    },
+  ],
+  conferencePresentation: {
+    title: "Oral Presenter, Int. Conf. on Environmental Science & Resource Management (ICESRM 2024)",
+    venue: "Mawlana Bhashani Science and Technology University, Tangail, Bangladesh",
+    date: "May 2024",
+  },
   experience: [
     {
       role: "Executive, Research and Development (Analytical)",
@@ -731,59 +754,53 @@ export const CV_DATA = {
       location: "Dhaka, Bangladesh",
       period: "May 2025 – Present",
       highlights: [
-        "Execute ICH Q2 analytical method validation and verification for raw materials and finished pharmaceutical products.",
-        "Conduct analytical method transfers, protocol-based studies, regulatory deficiency responses, and GLP/cGMP data integrity workflows.",
-        "Co-developed the internal ACME R&D Intelligence web platform unifying literature synthesis, API/excipient compatibility, PBBM/IVIVC, stability extrapolation, DoE, and USP column tools.",
+        "Conduct analytical method validation and verification for API and finished products.",
+        "Execute analytical method transfers, regulatory deficiency responses, and GLP/cGMP data integrity workflows.",
+        "Co-developed the internal ACME R&D Intelligence web platform unifying literature review, API/excipient compatibility, PBBM/IVIVC, stability extrapolation, and DOE.",
       ],
     },
   ],
   educationDetails: [
     {
       degree: "Master of Science (MS) in Chemistry",
-      institution: "Mawlana Bhashani Science and Technology University (MBSTU), Tangail, Bangladesh",
-      period: "May 2023 – Feb 2025",
-      cgpa: "3.84 / 4.00 (NST Fellow)",
+      institution: "Mawlana Bhashani Science and Technology University, Bangladesh",
+      period: "Date of Completion: 24 Feb 2025",
+      cgpa: "3.84 / 4.00",
       thesis:
-        "A Green Approach to Wastewater Treatment: Fe3O4/Sugarcane Bagasse Magnetic Composite for Dye Adsorption (12-credit MS Thesis)",
-      highlights:
-        "Hands-on characterization with FTIR, PXRD, FE-SEM, VSM, and BET; designed batch adsorption kinetics, equilibrium isotherms, and four-cycle NaOH regeneration studies.",
+        "A Green Approach to Wastewater Treatment: Fe3O4/Sugarcane Bagasse Magnetic Composite for Dye Adsorption (12 credits)",
+      supervisor: "Dr. Umme Salma",
+      highlights: "",
     },
     {
       degree: "Bachelor of Science (BSc Hons.) in Chemistry",
-      institution: "Mawlana Bhashani Science and Technology University (MBSTU), Tangail, Bangladesh",
-      period: "Feb 2018 – Dec 2023",
+      institution: "Mawlana Bhashani Science and Technology University, Bangladesh",
+      period: "Date of Completion: 04 Dec 2023",
       cgpa: "3.65 / 4.00",
       thesis:
-        "Modified Sugarcane Bagasse: A Potential Low-Cost Biosorbent for the Comparative Study of the Removal of Cationic and Anionic Dyes from Aquatic Environment (06-credit Project Work)",
-      highlights:
-        "Conducted UV-Vis spectrophotometry and batch adsorption studies optimizing pH, temperature, dosage, and contact time for reproducibility.",
+        "Modified Sugarcane Bagasse: A Potential Low-Cost Biosorbent for the Comparative Study of the Removal of Cationic and Anionic Dyes from Aquatic Environment (6 credits)",
+      supervisor: "Dr. Md Abdur Rahaman",
+      highlights: "",
     },
   ],
   skillRows: [
     {
-      label: "Scientific Expertise",
-      values:
-        "Physical, Organic & Inorganic Chemistry · Adsorption Kinetics & Isotherm Modeling · Porous Nanocomposites & Photocatalysis · ICH Q2 Method Validation & GLP/cGMP Compliance · Experimental Design & Supervision",
+      label: "Analytical & Characterization",
+      values: "UV-Vis, AAS, HPLC, GC, FTIR, and XRD",
     },
     {
-      label: "Analytical Instruments",
+      label: "Programming & AI/ML",
       values:
-        "Waters, Shimadzu & Dionex HPLC · UV-Vis Spectrophotometry · AAS · GC · FTIR · Powder XRD · FE-SEM · VSM · BET Surface Area · Malvern Laser Diffraction · Karl Fischer Titrator · Dissolution Tester",
+        "Python, Django, REST APIs, Machine Learning (QSAR/ADMET & predictive modeling), LangChain, n8n, SQL, Power BI, MS Excel",
     },
     {
-      label: "Computational & Modeling",
+      label: "Computational Chemistry",
       values:
-        "Gaussian · Avogadro · PyRx · PyMOL · Discovery Studio · Materials Studio · Molecular Docking & Dynamics · QSAR/ADMET Modeling",
-    },
-    {
-      label: "Software & Data Science",
-      values:
-        "Python · SQL / PostgreSQL · Power BI · Origin · MS Excel, Word, PowerPoint, OneNote",
+        "Gaussian, Avogadro, PyRx, PyMOL, Discovery Studio, Materials Studio (docking, MD simulation)",
     },
     {
       label: "Languages",
       values:
-        "Bengali (Native) · English (Intermediate — scientific writing & technical presentations)",
+        "Bengali (Native), English (Proficient: scientific writing & technical presentations)",
     },
   ] satisfies CvSkillRow[],
   references: [

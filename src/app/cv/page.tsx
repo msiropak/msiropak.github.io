@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowLeft, ExternalLink, FileDown } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { PrintButton } from "@/components/PrintButton";
+import { BackToTopButton } from "@/components/BackToTopButton";
 import {
   AWARDS,
   CERTIFICATIONS,
@@ -16,8 +17,35 @@ import {
 export const metadata: Metadata = {
   title: `Curriculum Vitae — ${PROFILE.name}`,
   description:
-    "Academic and R&D Curriculum Vitae of Md. Saidul Islam Ropak covering Education, Research Interests, Work Experience, Publications, Honors & Awards, Skills, Training, and Leadership.",
+    "Academic and R&D Curriculum Vitae of Md. Saidul Islam Ropak covering Research Interests, Education, Research Experience, Publications, Conference Presentation, Professional Experience, Awards, Skills, Leadership, and Training.",
 };
+
+function renderChemText(text: string): React.ReactNode {
+  const parts = text.split(/(Fe3O4)/g);
+  return parts.map((part, i) =>
+    part === "Fe3O4" ? (
+      <React.Fragment key={i}>
+        Fe<sub>3</sub>O<sub>4</sub>
+      </React.Fragment>
+    ) : (
+      <React.Fragment key={i}>{part}</React.Fragment>
+    )
+  );
+}
+
+function renderBoldRopak(authors: string): React.ReactNode {
+  const regex = /(M\. Saidul Islam Ropak|Md\. Saidul Islam Ropak|M\. S\. I\. Ropak)/g;
+  const parts = authors.split(regex);
+  return parts.map((part, i) =>
+    regex.test(part) ? (
+      <strong key={i} className="font-semibold text-[var(--ink)]">
+        {part}
+      </strong>
+    ) : (
+      <React.Fragment key={i}>{part}</React.Fragment>
+    )
+  );
+}
 
 const CV_EXCLUDED_LEADERSHIP_ROLES = new Set(["Program Volunteer"]);
 
@@ -38,9 +66,12 @@ export default function CvPage() {
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3 print:hidden">
           <Link
             href="/"
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--muted)] transition-colors hover:text-[var(--ink)]"
+            className="btn-tactile group inline-flex items-center gap-1.5 text-xs font-medium text-[var(--muted)] transition-colors hover:text-[var(--ink)]"
           >
-            <ArrowLeft className="h-3.5 w-3.5" strokeWidth={1.6} />
+            <ArrowLeft
+              className="h-3.5 w-3.5 transition-transform duration-200 group-hover:-translate-x-0.5"
+              strokeWidth={1.6}
+            />
             <span>Back to Portfolio</span>
           </Link>
 
@@ -49,16 +80,19 @@ export default function CvPage() {
             <a
               href={PROFILE.cvPath}
               download
-              className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--accent)] underline-offset-4 hover:underline"
+              className="btn-tactile group inline-flex items-center gap-1.5 text-xs font-medium text-[var(--accent)] underline-offset-4 hover:underline"
             >
-              <FileDown className="h-3.5 w-3.5" strokeWidth={1.6} />
+              <FileDown
+                className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-y-0.5"
+                strokeWidth={1.6}
+              />
               <span>Download PDF</span>
             </a>
           </div>
         </div>
 
-        {/* Centered Academic CV Header */}
-        <header className="mb-8 border-b border-[var(--hairline)] pb-6 text-center">
+        {/* Centered Academic CV Header (phone omitted) */}
+        <header className="hero-rise-1 mb-8 border-b border-[var(--hairline)] pb-6 text-center">
           <h1 className="font-serif-display text-3xl font-semibold tracking-tight text-[var(--ink)] sm:text-4xl">
             {PROFILE.name}
           </h1>
@@ -119,19 +153,19 @@ export default function CvPage() {
         </header>
 
         {/* Stacked Section Cards */}
-        <div className="space-y-4">
+        <div className="hero-rise-2 space-y-4">
           {/* Research Interests */}
-          <section className="rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
+          <section className="card-interactive rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
             <h2 className="font-mono-data mb-3.5 text-xs font-semibold uppercase tracking-[0.13em] text-[var(--accent)]">
               Research Interests
             </h2>
-            <p className="max-w-[68ch] text-sm leading-relaxed text-[var(--muted)]">
+            <p className="max-w-[74ch] text-sm leading-relaxed text-[var(--muted)]">
               {CV_DATA.researchSummary}
             </p>
           </section>
 
           {/* Education */}
-          <section className="rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
+          <section className="card-interactive rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
             <h2 className="font-mono-data mb-4 text-xs font-semibold uppercase tracking-[0.13em] text-[var(--accent)]">
               Education
             </h2>
@@ -140,29 +174,114 @@ export default function CvPage() {
                 <div key={edu.degree} className="space-y-1">
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <h3 className="text-sm font-semibold text-[var(--ink)]">{edu.degree}</h3>
-                    <span className="font-mono-data text-xs text-[var(--muted)]">
-                      {edu.period}
+                    <span className="font-mono-data text-xs font-medium text-[var(--accent)]">
+                      CGPA {edu.cgpa}
                     </span>
                   </div>
                   <div className="flex flex-wrap items-baseline justify-between gap-2 text-xs text-[var(--muted)]">
                     <span>{edu.institution}</span>
-                    <span className="font-mono-data font-medium text-[var(--accent)]">
-                      CGPA {edu.cgpa}
+                    <span className="font-mono-data text-xs text-[var(--muted)]">
+                      {edu.period}
                     </span>
                   </div>
                   <p className="pt-0.5 text-xs leading-relaxed text-[var(--muted)]">
                     <span className="font-medium text-[var(--ink)]">Thesis / Project:</span>{" "}
-                    {edu.thesis}
+                    {renderChemText(edu.thesis)}{" "}
+                    <span className="text-[var(--hairline-strong)]">|</span>{" "}
+                    <span className="font-medium text-[var(--ink)]">Supervisor:</span>{" "}
+                    {edu.supervisor}
                   </p>
                 </div>
               ))}
             </div>
           </section>
 
-          {/* Work Experience */}
-          <section className="rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
+          {/* Research Experience */}
+          <section className="card-interactive rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
             <h2 className="font-mono-data mb-4 text-xs font-semibold uppercase tracking-[0.13em] text-[var(--accent)]">
-              Work Experience
+              Research Experience
+            </h2>
+            <div className="space-y-5">
+              {CV_DATA.researchExperience.map((res) => (
+                <div key={res.role} className="space-y-1.5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <h3 className="text-sm font-semibold text-[var(--ink)]">{res.role}</h3>
+                    <span className="font-mono-data text-xs text-[var(--muted)]">
+                      {res.period}
+                    </span>
+                  </div>
+                  <ul className="list-disc space-y-1 pl-4 pt-0.5 text-xs leading-relaxed text-[var(--muted)]">
+                    {res.bullets.map((bullet) => (
+                      <li key={bullet}>{renderChemText(bullet)}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          {/* Publications */}
+          <section className="card-interactive rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
+            <h2 className="font-mono-data mb-4 text-xs font-semibold uppercase tracking-[0.13em] text-[var(--accent)]">
+              Peer-Reviewed Publications
+            </h2>
+            <div className="space-y-4">
+              {PUBLICATIONS.map((pub, idx) => (
+                <div key={pub.id} className="space-y-1">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <h3 className="text-sm font-semibold leading-snug text-[var(--ink)]">
+                      {idx + 1}. {renderChemText(pub.title)}
+                    </h3>
+                    <span className="font-mono-data shrink-0 text-xs text-[var(--muted)]">
+                      {pub.year}
+                    </span>
+                  </div>
+                  <p className="text-xs text-[var(--muted)]">{renderBoldRopak(pub.authors)}</p>
+                  <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs">
+                    <span className="italic text-[var(--ink)]">
+                      {pub.journal} ({pub.year}) {pub.volumePages}
+                    </span>
+                    <span className="font-mono-data text-[var(--accent)]">{pub.role}</span>
+                    <a
+                      href={`https://doi.org/${pub.doi}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-mono-data group inline-flex items-center gap-1 text-[var(--accent)] underline-offset-4 hover:underline"
+                    >
+                      <span>DOI: {pub.doi}</span>
+                      <ExternalLink
+                        className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                        strokeWidth={1.6}
+                      />
+                    </a>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          {/* Conference Presentation */}
+          <section className="card-interactive rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
+            <h2 className="font-mono-data mb-4 text-xs font-semibold uppercase tracking-[0.13em] text-[var(--accent)]">
+              Conference Presentation
+            </h2>
+            <div className="space-y-1">
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 className="text-sm font-semibold text-[var(--ink)]">
+                  {CV_DATA.conferencePresentation.title}
+                </h3>
+                <span className="font-mono-data text-xs text-[var(--muted)]">
+                  {CV_DATA.conferencePresentation.date}
+                </span>
+              </div>
+              <p className="text-xs text-[var(--muted)]">{CV_DATA.conferencePresentation.venue}</p>
+            </div>
+          </section>
+
+          {/* Work Experience */}
+          <section className="card-interactive rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
+            <h2 className="font-mono-data mb-4 text-xs font-semibold uppercase tracking-[0.13em] text-[var(--accent)]">
+              Professional Experience
             </h2>
             <div className="space-y-5">
               {CV_DATA.experience.map((exp) => (
@@ -186,45 +305,8 @@ export default function CvPage() {
             </div>
           </section>
 
-          {/* Publications */}
-          <section className="rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
-            <h2 className="font-mono-data mb-4 text-xs font-semibold uppercase tracking-[0.13em] text-[var(--accent)]">
-              Peer-Reviewed Publications
-            </h2>
-            <div className="space-y-4">
-              {PUBLICATIONS.map((pub, idx) => (
-                <div key={pub.id} className="space-y-1">
-                  <div className="flex flex-wrap items-baseline justify-between gap-2">
-                    <h3 className="text-sm font-semibold leading-snug text-[var(--ink)]">
-                      {idx + 1}. {pub.title}
-                    </h3>
-                    <span className="font-mono-data shrink-0 text-xs text-[var(--muted)]">
-                      {pub.year}
-                    </span>
-                  </div>
-                  <p className="text-xs text-[var(--muted)]">{pub.authors}</p>
-                  <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs">
-                    <span className="italic text-[var(--ink)]">
-                      {pub.journal} ({pub.year}) {pub.volumePages}
-                    </span>
-                    <span className="font-mono-data text-[var(--accent)]">{pub.role}</span>
-                    <a
-                      href={`https://doi.org/${pub.doi}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="font-mono-data inline-flex items-center gap-1 text-[var(--accent)] underline-offset-4 hover:underline"
-                    >
-                      <span>DOI: {pub.doi}</span>
-                      <ExternalLink className="h-3 w-3" strokeWidth={1.6} />
-                    </a>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </section>
-
           {/* Technical Skills & Languages (clean label/value rows without badge clutter) */}
-          <section className="rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
+          <section className="card-interactive rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
             <h2 className="font-mono-data mb-3 text-xs font-semibold uppercase tracking-[0.13em] text-[var(--accent)]">
               Skills, Instrumentation &amp; Languages
             </h2>
@@ -244,7 +326,7 @@ export default function CvPage() {
           </section>
 
           {/* Honors & Awards */}
-          <section className="rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
+          <section className="card-interactive rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
             <h2 className="font-mono-data mb-4 text-xs font-semibold uppercase tracking-[0.13em] text-[var(--accent)]">
               Honors &amp; Awards
             </h2>
@@ -264,7 +346,7 @@ export default function CvPage() {
           </section>
 
           {/* Leadership */}
-          <section className="rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
+          <section className="card-interactive rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
             <h2 className="font-mono-data mb-4 text-xs font-semibold uppercase tracking-[0.13em] text-[var(--accent)]">
               Leadership
             </h2>
@@ -286,7 +368,7 @@ export default function CvPage() {
           </section>
 
           {/* Training & Certifications */}
-          <section className="rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
+          <section className="card-interactive rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
             <h2 className="font-mono-data mb-4 text-xs font-semibold uppercase tracking-[0.13em] text-[var(--accent)]">
               Training &amp; Certifications
             </h2>
@@ -307,6 +389,8 @@ export default function CvPage() {
           </section>
         </div>
       </main>
+
+      <BackToTopButton />
 
       <footer className="mt-6 border-t border-[var(--hairline)] bg-[var(--surface)]/55 py-6 print:hidden">
         <div className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-4 px-4 text-xs text-[var(--muted)] sm:px-6">

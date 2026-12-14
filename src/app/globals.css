@@ -100,6 +100,41 @@ a {
   }
 }
 
+@keyframes backdropFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes subtlePop {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.5;
+  }
+  60% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes staggerChild {
+  from {
+    opacity: 0.35;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .accordion-grid {
   display: grid;
   grid-template-rows: 0fr;
@@ -120,14 +155,41 @@ a {
 
 .btn-tactile {
   transition:
-    transform 150ms var(--ease-mineral),
-    background-color 180ms ease,
-    border-color 180ms ease,
+    transform 160ms var(--ease-mineral),
+    background-color 200ms ease,
+    border-color 200ms ease,
+    box-shadow 220ms ease,
     color 180ms ease;
 }
 
 .btn-tactile:active {
-  transform: scale(0.98);
+  transform: scale(0.975);
+}
+
+.card-interactive {
+  transition:
+    transform 260ms var(--ease-mineral),
+    border-color 240ms ease,
+    box-shadow 260ms var(--ease-mineral),
+    background-color 240ms ease;
+}
+
+.card-interactive:hover {
+  transform: translateY(-2px);
+  border-color: rgba(15, 118, 110, 0.38);
+  box-shadow: 0 12px 28px -14px rgba(22, 48, 86, 0.16);
+}
+
+.pill-interactive {
+  transition:
+    transform 180ms var(--ease-mineral),
+    background-color 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease;
+}
+
+.pill-interactive:hover {
+  transform: translateY(-1px);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -135,16 +197,40 @@ a {
     animation: panelEnter 280ms var(--ease-mineral) both;
   }
 
+  .animate-backdrop {
+    animation: backdropFade 200ms ease-out both;
+  }
+
+  .animate-pop {
+    animation: subtlePop 280ms var(--ease-mineral) both;
+  }
+
   .hero-rise-1 {
-    animation: heroRise 420ms var(--ease-mineral) 0ms both;
+    animation: heroRise 440ms var(--ease-mineral) 0ms both;
   }
 
   .hero-rise-2 {
-    animation: heroRise 420ms var(--ease-mineral) 70ms both;
+    animation: heroRise 440ms var(--ease-mineral) 80ms both;
   }
 
   .hero-rise-3 {
-    animation: heroRise 420ms var(--ease-mineral) 140ms both;
+    animation: heroRise 440ms var(--ease-mineral) 160ms both;
+  }
+
+  [data-revealed="true"] .stagger-item {
+    animation: staggerChild 420ms var(--ease-mineral) both;
+  }
+  [data-revealed="true"] .stagger-item:nth-child(2) {
+    animation-delay: 60ms;
+  }
+  [data-revealed="true"] .stagger-item:nth-child(3) {
+    animation-delay: 120ms;
+  }
+  [data-revealed="true"] .stagger-item:nth-child(4) {
+    animation-delay: 180ms;
+  }
+  [data-revealed="true"] .stagger-item:nth-child(n + 5) {
+    animation-delay: 220ms;
   }
 }
 
@@ -157,12 +243,20 @@ a {
   .btn-tactile,
   .btn-tactile:hover,
   .btn-tactile:active,
+  .card-interactive,
+  .card-interactive:hover,
+  .pill-interactive,
+  .pill-interactive:hover,
   .animate-panel,
+  .animate-backdrop,
+  .animate-pop,
   .hero-rise-1,
   .hero-rise-2,
-  .hero-rise-3 {
+  .hero-rise-3,
+  [data-revealed="true"] .stagger-item {
     animation: none !important;
     transition: none !important;
     transform: none !important;
+    box-shadow: none !important;
   }
 }
