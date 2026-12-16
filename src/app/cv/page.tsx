@@ -331,10 +331,10 @@ export default function CvPage() {
             </div>
           </section>
 
-          {/* Honors & Awards */}
+          {/* Awards & Fellowships */}
           <section className="card-interactive rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
             <h2 className="font-mono-data mb-4 text-xs font-semibold uppercase tracking-[0.13em] text-[var(--accent)]">
-              Honors &amp; Awards
+              Awards &amp; Fellowships
             </h2>
             <div className="space-y-3.5">
               {AWARDS.map((aw) => (

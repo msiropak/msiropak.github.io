@@ -158,7 +158,7 @@ export function CredentialsShowcase() {
       {/* SECTION: Honors & Awards */}
       <section id="awards" className="scroll-mt-20 border-t border-[var(--hairline)] py-11 sm:py-16">
         <h2 className="font-serif-display text-2xl font-semibold text-[var(--ink)] sm:text-3xl">
-          Honors &amp; Awards
+          Awards &amp; Fellowships
         </h2>
         <div className="mt-6 grid border-y border-[var(--hairline)] divide-y divide-[var(--hairline)] md:grid-cols-2 md:divide-y-0">
           {AWARDS.map((aw, idx) => {

@@ -12,7 +12,7 @@ const NAV_ITEMS = [
   { href: "#publications", id: "publications", label: "Publications" },
   { href: "#experience", id: "experience", label: "Experience" },
   { href: "#education", id: "education", label: "Education" },
-  { href: "#awards", id: "awards", label: "Honors & Awards" },
+  { href: "#awards", id: "awards", label: "Awards & Fellowships" },
   { href: "#leadership", id: "leadership", label: "Leadership" },
   { href: "#certifications", id: "certifications", label: "Training & Certifications" },
   { href: "#gallery", id: "gallery", label: "Gallery" },
