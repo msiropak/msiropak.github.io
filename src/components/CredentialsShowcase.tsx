@@ -106,7 +106,11 @@ const GALLERY_CATEGORIES: { id: GalleryCategory; label: string }[] = [
   { id: "Campus and Conference Programs", label: "Campus and Conference Programs" },
 ];
 
-export function CredentialsShowcase() {
+export function CredentialsShowcase({
+  afterAwardsSlot,
+}: {
+  afterAwardsSlot?: React.ReactNode;
+}) {
   const [category, setCategory] = useState<GalleryCategory>("All");
   const [proofImgIndex, setProofImgIndex] = useState<Record<string, number>>({});
   const [lightboxState, setLightboxState] = useState<{
@@ -206,6 +210,8 @@ export function CredentialsShowcase() {
           })}
         </div>
       </section>
+
+      {afterAwardsSlot}
 
       {/* SECTION: Leadership */}
       <section id="leadership" className="scroll-mt-20 border-t border-[var(--hairline)] py-11 sm:py-16">

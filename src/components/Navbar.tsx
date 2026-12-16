@@ -9,10 +9,12 @@ import { PROFILE } from "@/data/portfolio";
 const NAV_ITEMS = [
   { href: "#about", id: "about", label: "About" },
   { href: "#research", id: "research", label: "Research" },
+  { href: "#education", id: "education", label: "Education" },
+  { href: "#research-experience", id: "research-experience", label: "Research Exp." },
   { href: "#publications", id: "publications", label: "Publications" },
   { href: "#experience", id: "experience", label: "Experience" },
-  { href: "#education", id: "education", label: "Education" },
   { href: "#awards", id: "awards", label: "Awards & Fellowships" },
+  { href: "#skills", id: "skills", label: "Skills" },
   { href: "#leadership", id: "leadership", label: "Leadership" },
   { href: "#certifications", id: "certifications", label: "Training & Certifications" },
   { href: "#gallery", id: "gallery", label: "Gallery" },
@@ -111,7 +113,7 @@ export function Navbar() {
         </Link>
 
         <nav
-          className="hidden items-center justify-end gap-x-2.5 gap-y-1 lg:flex lg:flex-wrap xl:flex-nowrap xl:gap-x-3.5"
+          className="hidden items-center justify-end gap-x-2.5 gap-y-1 xl:flex xl:flex-nowrap"
           aria-label="Primary navigation"
         >
           {NAV_ITEMS.map((item) => {
@@ -160,7 +162,7 @@ export function Navbar() {
           onClick={() => setOpen((v) => !v)}
           aria-label={open ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={open}
-          className="btn-tactile inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg border border-[var(--hairline)] text-[var(--ink)] hover:bg-[var(--surface)] lg:hidden"
+          className="btn-tactile inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg border border-[var(--hairline)] text-[var(--ink)] hover:bg-[var(--surface)] xl:hidden"
         >
           {open ? (
             <X className="h-5 w-5" strokeWidth={1.6} />
@@ -171,7 +173,7 @@ export function Navbar() {
       </div>
 
       {/* Smooth mobile navigation accordion */}
-      <div className="accordion-grid lg:hidden" data-open={open}>
+      <div className="accordion-grid xl:hidden" data-open={open}>
         <div className="accordion-inner">
           <nav
             aria-label="Mobile navigation"

@@ -2,9 +2,11 @@ import React from "react";
 import { ExternalLink } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { ResearchWorkbenchSection } from "@/components/ResearchWorkbenchSection";
+import { ResearchExperienceSection } from "@/components/ResearchExperienceSection";
 import { PublicationsSection } from "@/components/PublicationsSection";
 import { RndPlatformShowcase } from "@/components/RndPlatformShowcase";
 import { CredentialsShowcase } from "@/components/CredentialsShowcase";
+import { SkillsSection } from "@/components/SkillsSection";
 import { CopyEmailButton } from "@/components/CopyEmailButton";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { BackToTopButton } from "@/components/BackToTopButton";
@@ -106,19 +108,9 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* SECTION: Research Interests & Interactive 3D Molecular Workbench */}
+        {/* SECTION: Research Interests */}
         <ScrollReveal>
           <ResearchWorkbenchSection />
-        </ScrollReveal>
-
-        {/* SECTION: Publications */}
-        <ScrollReveal>
-          <PublicationsSection />
-        </ScrollReveal>
-
-        {/* SECTION: Experience — Pharmaceutical R&D & Scientific Software */}
-        <ScrollReveal>
-          <RndPlatformShowcase />
         </ScrollReveal>
 
         {/* SECTION: Education */}
@@ -133,7 +125,7 @@ export default function HomePage() {
                 {PROFILE.education.map((edu, idx) => (
                   <div
                     key={edu.degree}
-                    className={`space-y-2 ${idx === 0 ? "pt-1 md:pr-6" : "pt-5 md:pl-6 md:pt-1"}`}
+                    className={`stagger-item space-y-2 ${idx === 0 ? "pt-1 md:pr-6" : "pt-5 md:pl-6 md:pt-1"}`}
                   >
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <h3 className="text-sm font-semibold text-[var(--ink)]">{edu.degree}</h3>
@@ -158,9 +150,30 @@ export default function HomePage() {
           </section>
         </ScrollReveal>
 
-        {/* SECTIONS: Honors & Awards (#awards), Leadership (#leadership), Training & Certs (#certifications), Gallery (#gallery) */}
+        {/* SECTION: Research Experience */}
         <ScrollReveal>
-          <CredentialsShowcase />
+          <ResearchExperienceSection />
+        </ScrollReveal>
+
+        {/* SECTION: Publications */}
+        <ScrollReveal>
+          <PublicationsSection />
+        </ScrollReveal>
+
+        {/* SECTION: Experience — Pharmaceutical R&D & Scientific Software */}
+        <ScrollReveal>
+          <RndPlatformShowcase />
+        </ScrollReveal>
+
+        {/* SECTIONS: Awards & Fellowships (#awards), Skills (#skills), Leadership (#leadership), Training & Certs (#certifications), Gallery (#gallery) */}
+        <ScrollReveal>
+          <CredentialsShowcase
+            afterAwardsSlot={
+              <ScrollReveal>
+                <SkillsSection />
+              </ScrollReveal>
+            }
+          />
         </ScrollReveal>
       </main>
 
