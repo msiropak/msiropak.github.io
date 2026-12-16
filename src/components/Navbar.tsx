@@ -8,7 +8,7 @@ import { PROFILE } from "@/data/portfolio";
 
 const NAV_ITEMS = [
   { href: "#about", id: "about", label: "About" },
-  { href: "#research", id: "research", label: "Research" },
+  { href: "#research", id: "research", label: "Research Interests" },
   { href: "#education", id: "education", label: "Education" },
   { href: "#research-experience", id: "research-experience", label: "Research Exp." },
   { href: "#publications", id: "publications", label: "Publications" },
@@ -87,7 +87,7 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-[var(--hairline)] bg-[var(--bg)]/95 backdrop-blur-sm transition-colors duration-200 print:hidden">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-2.5 sm:px-6 lg:px-4 xl:gap-3 xl:px-6">
         <Link
           href="/"
           className="group flex min-h-7 shrink-0 items-center gap-1.5 py-1 text-xs font-semibold tracking-tight text-[var(--ink)] transition-colors hover:text-[var(--accent)] xl:gap-2 xl:text-sm"
@@ -113,7 +113,7 @@ export function Navbar() {
         </Link>
 
         <nav
-          className="hidden items-center justify-end gap-x-2 gap-y-1 lg:flex lg:flex-nowrap xl:gap-x-3"
+          className="hidden items-center justify-end gap-x-1.5 gap-y-1 lg:flex lg:flex-nowrap xl:gap-x-2"
           aria-label="Primary navigation"
         >
           {NAV_ITEMS.map((item) => {
