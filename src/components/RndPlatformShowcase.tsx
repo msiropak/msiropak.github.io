@@ -58,7 +58,7 @@ export function RndPlatformShowcase() {
                 <h4 className="text-sm font-semibold leading-snug text-[var(--ink)]">
                   {pillar.title}
                 </h4>
-                <p className="text-xs leading-relaxed text-[var(--muted)]">
+                <p className="text-[13px] leading-relaxed text-[var(--muted)]">
                   {pillar.description}
                 </p>
               </div>

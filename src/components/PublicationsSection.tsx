@@ -90,6 +90,8 @@ export function PublicationsSection() {
                       <img
                         src={pub.figureImage}
                         alt={pub.figureAlt ?? pub.title}
+                        loading="lazy"
+                        decoding="async"
                         className="h-full w-full object-contain transition-transform duration-300 ease-out group-hover:scale-[1.03]"
                       />
                     </div>

@@ -13,16 +13,22 @@ import { PROFILE } from "@/data/portfolio";
 export default function HomePage() {
   return (
     <div id="top" className="min-h-screen bg-[var(--bg)] text-[var(--ink)]">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-[var(--ink)] focus:px-3.5 focus:py-2 focus:text-xs focus:font-medium focus:text-[var(--accent-ink)] focus:shadow-md"
+      >
+        Skip to main content
+      </a>
       <Navbar />
 
-      <main className="mx-auto max-w-6xl px-4 sm:px-6">
+      <main id="main-content" className="mx-auto max-w-6xl px-4 sm:px-6">
         {/* HERO / ABOUT ME: Editorial Profile + Portrait */}
-        <section id="about" className="scroll-mt-20 py-12 sm:py-16 lg:py-20">
-          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+        <section id="about" className="scroll-mt-20 py-8 sm:py-14 lg:py-20">
+          <div className="grid items-center gap-6 sm:gap-10 lg:grid-cols-12 lg:gap-12">
             {/* Left column: Name, specialty, bio paragraphs, actions & academic links */}
-            <div className="hero-rise-1 min-w-0 space-y-5 lg:col-span-7">
-              <div className="space-y-2">
-                <h1 className="font-serif-display text-4xl font-semibold leading-[1.12] tracking-tight text-[var(--ink)] sm:text-5xl">
+            <div className="hero-rise-1 min-w-0 space-y-4 sm:space-y-5 lg:col-span-7">
+              <div className="space-y-1.5 sm:space-y-2">
+                <h1 className="font-serif-display text-3xl font-semibold leading-[1.12] tracking-tight text-[var(--ink)] sm:text-5xl">
                   {PROFILE.name}
                 </h1>
                 <p className="text-sm font-medium text-[var(--accent)] sm:text-base">
@@ -30,7 +36,7 @@ export default function HomePage() {
                 </p>
               </div>
 
-              <div className="hero-rise-2 max-w-[68ch] space-y-4 text-base leading-relaxed text-[var(--muted)]">
+              <div className="hero-rise-2 max-w-[68ch] space-y-3 text-[15px] leading-relaxed text-[var(--muted)] sm:space-y-4 sm:text-base">
                 <p>
                   I am an Executive in Analytical Research &amp; Development at <span className="font-medium text-[var(--ink)]">The ACME Laboratories Ltd.</span>, working in regulated pharmaceutical R&amp;D on analytical method validation under GLP and QMS standards.
                 </p>
@@ -40,12 +46,12 @@ export default function HomePage() {
               </div>
 
               {/* Verified profile anchors */}
-              <div className="hero-rise-3 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-[var(--hairline)] pt-4 text-xs font-medium text-[var(--muted)]">
+              <div className="hero-rise-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 border-t border-[var(--hairline)] pt-3.5 text-xs font-medium text-[var(--muted)] sm:pt-4">
                 <a
                   href={PROFILE.links.scholar}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-1 transition-colors hover:text-[var(--ink)]"
+                  className="group inline-flex min-h-7 items-center gap-1 py-1 transition-colors hover:text-[var(--ink)]"
                 >
                   <span>Google Scholar</span>
                   <ExternalLink className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" strokeWidth={1.6} />
@@ -54,7 +60,7 @@ export default function HomePage() {
                   href={PROFILE.links.orcid}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-1 transition-colors hover:text-[var(--ink)]"
+                  className="group inline-flex min-h-7 items-center gap-1 py-1 transition-colors hover:text-[var(--ink)]"
                 >
                   <span>ORCID</span>
                   <ExternalLink className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" strokeWidth={1.6} />
@@ -63,7 +69,7 @@ export default function HomePage() {
                   href={PROFILE.links.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-1 transition-colors hover:text-[var(--ink)]"
+                  className="group inline-flex min-h-7 items-center gap-1 py-1 transition-colors hover:text-[var(--ink)]"
                 >
                   <span>LinkedIn</span>
                   <ExternalLink className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" strokeWidth={1.6} />
@@ -72,7 +78,7 @@ export default function HomePage() {
                   href={PROFILE.links.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-1 transition-colors hover:text-[var(--ink)]"
+                  className="group inline-flex min-h-7 items-center gap-1 py-1 transition-colors hover:text-[var(--ink)]"
                 >
                   <span>GitHub</span>
                   <ExternalLink className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" strokeWidth={1.6} />
@@ -83,13 +89,15 @@ export default function HomePage() {
 
             {/* Right column: Prominent Formal Studio Portrait */}
             <div className="hero-rise-2 order-first flex flex-col items-center lg:order-last lg:col-span-5">
-              <div className="h-52 w-52 overflow-hidden rounded-full border border-[var(--hairline-strong)] bg-white p-1.5 shadow-sm transition-all duration-500 ease-out hover:border-[var(--accent)]/45 hover:shadow-md sm:h-64 sm:w-64 lg:h-72 lg:w-72">
+              <div className="h-44 w-44 overflow-hidden rounded-full border border-[var(--hairline-strong)] bg-white p-1.5 shadow-sm transition-all duration-500 ease-out hover:border-[var(--accent)]/45 hover:shadow-md sm:h-64 sm:w-64 lg:h-72 lg:w-72">
                 <div className="h-full w-full overflow-hidden rounded-full bg-white">
                   <img
                     src="/images/saidul-ropak-portrait.jpg"
                     alt="Md. Saidul Islam Ropak, formal portrait"
                     width={1254}
                     height={1254}
+                    fetchPriority="high"
+                    decoding="async"
                     className="h-full w-full object-cover object-top transition-transform duration-500 ease-out hover:scale-[1.03]"
                   />
                 </div>
@@ -140,7 +148,7 @@ export default function HomePage() {
                     {edu.rank ? (
                       <p className="text-xs font-medium text-[var(--ink)]">{edu.rank}</p>
                     ) : null}
-                    <p className="text-xs leading-relaxed text-[var(--muted)]">
+                    <p className="text-[13px] leading-relaxed text-[var(--muted)]">
                       <span className="font-medium text-[var(--ink)]">Research:</span> {edu.thesis}
                     </p>
                   </div>
@@ -176,7 +184,7 @@ export default function HomePage() {
               href={PROFILE.links.scholar}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-[var(--ink)]"
+              className="inline-flex min-h-7 items-center py-1 transition-colors hover:text-[var(--ink)]"
             >
               Google Scholar
             </a>
@@ -184,7 +192,7 @@ export default function HomePage() {
               href={PROFILE.links.orcid}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-[var(--ink)]"
+              className="inline-flex min-h-7 items-center py-1 transition-colors hover:text-[var(--ink)]"
             >
               ORCID
             </a>
@@ -192,7 +200,7 @@ export default function HomePage() {
               href={PROFILE.links.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-[var(--ink)]"
+              className="inline-flex min-h-7 items-center py-1 transition-colors hover:text-[var(--ink)]"
             >
               LinkedIn
             </a>
@@ -200,7 +208,7 @@ export default function HomePage() {
               href={PROFILE.links.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-[var(--ink)]"
+              className="inline-flex min-h-7 items-center py-1 transition-colors hover:text-[var(--ink)]"
             >
               GitHub
             </a>

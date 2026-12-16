@@ -46,17 +46,19 @@ function ProofPreviewCard({
           key={currentMedia.src}
           src={currentMedia.src}
           alt={currentMedia.caption}
+          loading="lazy"
+          decoding="async"
           className="animate-panel h-full w-full object-contain transition-transform duration-300 ease-out group-hover:scale-[1.03]"
         />
       </button>
-      <div className="flex items-center justify-between gap-1 border-t border-[var(--hairline)] bg-[var(--surface)] px-2 py-1 text-xs">
+      <div className="flex items-center justify-between gap-1 border-t border-[var(--hairline)] bg-[var(--surface)] px-1.5 py-1 text-xs">
         {hasMulti ? (
           <div className="flex items-center gap-0.5">
             <button
               type="button"
               onClick={() => onCycle(-1)}
               aria-label={`Previous image for ${title}`}
-              className="btn-tactile inline-flex h-5 w-5 cursor-pointer items-center justify-center rounded text-[var(--ink)] transition-colors hover:bg-white"
+              className="btn-tactile inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-md text-[var(--ink)] transition-colors hover:bg-white"
             >
               <ChevronLeft className="h-3.5 w-3.5" strokeWidth={1.7} />
             </button>
@@ -67,7 +69,7 @@ function ProofPreviewCard({
               type="button"
               onClick={() => onCycle(1)}
               aria-label={`Next image for ${title}`}
-              className="btn-tactile inline-flex h-5 w-5 cursor-pointer items-center justify-center rounded text-[var(--ink)] transition-colors hover:bg-white"
+              className="btn-tactile inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-md text-[var(--ink)] transition-colors hover:bg-white"
             >
               <ChevronRight className="h-3.5 w-3.5" strokeWidth={1.7} />
             </button>
@@ -76,7 +78,7 @@ function ProofPreviewCard({
           <button
             type="button"
             onClick={onInspect}
-            className="cursor-pointer truncate pl-0.5 font-medium text-[var(--ink)]"
+            className="inline-flex min-h-7 cursor-pointer items-center truncate pl-1 font-medium text-[var(--ink)]"
           >
             {singleLabel}
           </button>
@@ -85,7 +87,7 @@ function ProofPreviewCard({
           type="button"
           onClick={onInspect}
           aria-label={`Enlarge ${title} records`}
-          className="btn-tactile inline-flex h-5 w-5 shrink-0 cursor-pointer items-center justify-center rounded text-[var(--accent)] transition-colors hover:bg-white"
+          className="btn-tactile inline-flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-md text-[var(--accent)] transition-colors hover:bg-white"
         >
           <ZoomIn className="h-3.5 w-3.5" strokeWidth={1.6} />
         </button>
@@ -184,7 +186,7 @@ export function CredentialsShowcase() {
                   <h3 className="text-sm font-semibold leading-snug text-[var(--ink)]">
                     {aw.title}
                   </h3>
-                  <p className="text-xs leading-relaxed text-[var(--muted)]">{aw.detail}</p>
+                  <p className="text-[13px] leading-relaxed text-[var(--muted)]">{aw.detail}</p>
                 </div>
 
                 {proofs.length > 0 ? (
@@ -239,7 +241,7 @@ export function CredentialsShowcase() {
                   <h3 className="text-sm font-semibold leading-snug text-[var(--ink)]">
                     {item.role}
                   </h3>
-                  <p className="text-xs leading-relaxed text-[var(--muted)]">{item.detail}</p>
+                  <p className="text-[13px] leading-relaxed text-[var(--muted)]">{item.detail}</p>
                 </div>
 
                 {proofs.length > 0 ? (
@@ -302,7 +304,7 @@ export function CredentialsShowcase() {
                       ID: {cert.credentialId}
                     </div>
                   ) : null}
-                  <p className="text-xs leading-relaxed text-[var(--muted)]">{cert.detail}</p>
+                  <p className="text-[13px] leading-relaxed text-[var(--muted)]">{cert.detail}</p>
                 </div>
 
                 {proofs.length > 0 ? (
@@ -368,6 +370,8 @@ export function CredentialsShowcase() {
                 <img
                   src={entry.src}
                   alt={entry.caption}
+                  loading="lazy"
+                  decoding="async"
                   className={`h-full w-full transition-transform duration-300 ease-out group-hover:scale-[1.03] ${
                     entry.isBannerStrip ? "object-contain" : "object-cover object-top"
                   }`}

@@ -59,9 +59,15 @@ const CV_EXCLUDED_CERTIFICATION_TITLES = new Set([
 export default function CvPage() {
   return (
     <div id="top" className="min-h-screen bg-[var(--bg)] text-[var(--ink)]">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-[var(--ink)] focus:px-3.5 focus:py-2 focus:text-xs focus:font-medium focus:text-[var(--accent-ink)] focus:shadow-md"
+      >
+        Skip to main content
+      </a>
       <Navbar />
 
-      <main className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14">
+      <main id="main-content" className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14">
         {/* Back link & utility strip */}
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3 print:hidden">
           <Link
@@ -101,7 +107,7 @@ export default function CvPage() {
           <div className="mt-3 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs">
             <a
               href={`mailto:${PROFILE.email}`}
-              className="text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
+              className="inline-flex min-h-7 items-center py-1 text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
             >
               {PROFILE.email}
             </a>
@@ -112,7 +118,7 @@ export default function CvPage() {
               href={PROFILE.links.scholar}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
+              className="inline-flex min-h-7 items-center py-1 text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
             >
               Google Scholar
             </a>
@@ -123,7 +129,7 @@ export default function CvPage() {
               href={PROFILE.links.orcid}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
+              className="inline-flex min-h-7 items-center py-1 text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
             >
               ORCID
             </a>
@@ -134,7 +140,7 @@ export default function CvPage() {
               href={PROFILE.links.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
+              className="inline-flex min-h-7 items-center py-1 text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
             >
               LinkedIn
             </a>
@@ -145,7 +151,7 @@ export default function CvPage() {
               href={PROFILE.links.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
+              className="inline-flex min-h-7 items-center py-1 text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
             >
               GitHub
             </a>

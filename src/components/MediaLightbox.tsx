@@ -108,7 +108,7 @@ export function MediaLightbox({
               type="button"
               onClick={onClose}
               aria-label="Close viewer"
-              className="btn-tactile inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-lg border border-[var(--hairline)] text-[var(--ink)] hover:bg-[var(--surface)]"
+              className="btn-tactile inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-lg border border-[var(--hairline)] text-[var(--ink)] hover:bg-[var(--surface)]"
             >
               <X className="h-4 w-4" strokeWidth={1.6} />
             </button>
@@ -121,6 +121,7 @@ export function MediaLightbox({
             key={current.src}
             src={current.src}
             alt={current.caption}
+            decoding="async"
             className="animate-panel max-h-[68vh] w-auto max-w-full rounded-lg border border-[var(--hairline)] bg-white object-contain"
           />
 
@@ -130,7 +131,7 @@ export function MediaLightbox({
                 type="button"
                 onClick={() => setIndex((i) => (i - 1 + slides.length) % slides.length)}
                 aria-label="Previous image"
-                className="btn-tactile group absolute left-3 top-1/2 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[var(--hairline-strong)] bg-[var(--surface-raised)]/95 text-[var(--ink)] hover:bg-white"
+                className="btn-tactile group absolute left-3 top-1/2 flex h-11 w-11 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[var(--hairline-strong)] bg-[var(--surface-raised)]/95 text-[var(--ink)] hover:bg-white sm:h-10 sm:w-10"
               >
                 <ChevronLeft
                   className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-0.5"
@@ -141,7 +142,7 @@ export function MediaLightbox({
                 type="button"
                 onClick={() => setIndex((i) => (i + 1) % slides.length)}
                 aria-label="Next image"
-                className="btn-tactile group absolute right-3 top-1/2 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[var(--hairline-strong)] bg-[var(--surface-raised)]/95 text-[var(--ink)] hover:bg-white"
+                className="btn-tactile group absolute right-3 top-1/2 flex h-11 w-11 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[var(--hairline-strong)] bg-[var(--surface-raised)]/95 text-[var(--ink)] hover:bg-white sm:h-10 sm:w-10"
               >
                 <ChevronRight
                   className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5"

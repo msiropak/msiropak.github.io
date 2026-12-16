@@ -85,10 +85,10 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-[var(--hairline)] bg-[var(--bg)]/95 backdrop-blur-sm transition-colors duration-200 print:hidden">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2.5 sm:px-6">
         <Link
           href="/"
-          className="group flex shrink-0 items-center gap-2 text-xs font-semibold tracking-tight text-[var(--ink)] transition-colors hover:text-[var(--accent)] xl:text-sm"
+          className="group flex min-h-7 shrink-0 items-center gap-2 py-1 text-xs font-semibold tracking-tight text-[var(--ink)] transition-colors hover:text-[var(--accent)] xl:text-sm"
         >
           <svg
             width="20"
@@ -116,7 +116,7 @@ export function Navbar() {
         >
           {NAV_ITEMS.map((item) => {
             const isActive = !isCvPage && activeId === item.id;
-            const linkClass = `relative whitespace-nowrap py-1 text-xs font-medium transition-colors duration-200 ${
+            const linkClass = `relative inline-flex min-h-7 items-center whitespace-nowrap py-1 text-xs font-medium transition-colors duration-200 ${
               isActive ? "text-[var(--ink)]" : "text-[var(--muted)] hover:text-[var(--ink)]"
             }`;
             const underline = (
@@ -141,7 +141,7 @@ export function Navbar() {
           })}
           <Link
             href="/cv"
-            className={`relative whitespace-nowrap py-1 text-xs font-medium transition-colors duration-200 ${
+            className={`relative inline-flex min-h-7 items-center whitespace-nowrap py-1 text-xs font-medium transition-colors duration-200 ${
               isCvPage ? "text-[var(--ink)]" : "text-[var(--muted)] hover:text-[var(--ink)]"
             }`}
           >
