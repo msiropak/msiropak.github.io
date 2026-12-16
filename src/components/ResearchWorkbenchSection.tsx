@@ -1,5 +1,6 @@
 import React from "react";
 import { PROFILE } from "@/data/portfolio";
+import { SpotlightCard } from "@/components/SpotlightCard";
 
 export function ResearchWorkbenchSection() {
   return (
@@ -11,15 +12,15 @@ export function ResearchWorkbenchSection() {
       <div className="card-interactive mt-6 overflow-hidden rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)]">
         <div className="grid divide-y divide-[var(--hairline)] lg:grid-cols-3 lg:divide-x lg:divide-y-0">
           {PROFILE.researchInterests.map((item) => (
-            <div
+            <SpotlightCard
               key={item.title}
-              className="stagger-item space-y-2 p-5 transition-colors duration-200 hover:bg-[var(--surface)]/25 sm:p-6"
+              className="stagger-item space-y-2 p-5 transition-colors duration-200 sm:p-6"
             >
               <h3 className="text-sm font-semibold leading-snug text-[var(--ink)]">
                 {item.title}
               </h3>
               <p className="text-[13px] leading-relaxed text-[var(--muted)]">{item.detail}</p>
-            </div>
+            </SpotlightCard>
           ))}
         </div>
       </div>

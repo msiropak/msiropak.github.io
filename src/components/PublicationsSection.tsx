@@ -9,6 +9,7 @@ type FilterMode = "all" | "first" | "elsevier";
 
 export function PublicationsSection() {
   const [filter, setFilter] = useState<FilterMode>("all");
+  const [filterSeq, setFilterSeq] = useState(0);
   const [openBibId, setOpenBibId] = useState<string | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [lightboxPub, setLightboxPub] = useState<Publication | null>(null);
@@ -48,7 +49,13 @@ export function PublicationsSection() {
                 key={btn.id}
                 type="button"
                 aria-pressed={active}
-                onClick={() => setFilter(btn.id as FilterMode)}
+                onClick={() => {
+                  const next = btn.id as FilterMode;
+                  if (next !== filter) {
+                    setFilter(next);
+                    setFilterSeq((s) => s + 1);
+                  }
+                }}
                 className={`btn-tactile pill-interactive cursor-pointer rounded-lg px-3 py-1.5 text-xs font-medium ${
                   active
                     ? "bg-[var(--ink)] text-[var(--accent-ink)]"
@@ -62,14 +69,20 @@ export function PublicationsSection() {
         </div>
       </div>
 
-      <div className="mt-8 divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
-        {visible.map((pub) => {
+      <div
+        key={filterSeq}
+        className="mt-8 divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]"
+      >
+        {visible.map((pub, idx) => {
           const isBibOpen = openBibId === pub.id;
           const isCopied = copiedId === pub.id;
           return (
             <article
               key={pub.id}
-              className="stagger-item animate-panel py-6 transition-colors duration-200 first:pt-5 last:pb-5 hover:bg-[var(--surface)]/25"
+              style={filterSeq > 0 ? { animationDelay: `${Math.min(idx * 55, 220)}ms` } : undefined}
+              className={`stagger-item py-6 transition-colors duration-200 first:pt-5 last:pb-5 hover:bg-[var(--surface)]/25 ${
+                filterSeq > 0 ? "animate-card-enter" : ""
+              }`}
             >
               <div
                 className={

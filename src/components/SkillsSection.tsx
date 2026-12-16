@@ -1,5 +1,6 @@
 import React from "react";
 import { CV_DATA } from "@/data/portfolio";
+import { SpotlightCard } from "@/components/SpotlightCard";
 
 export function SkillsSection() {
   return (
@@ -10,13 +11,13 @@ export function SkillsSection() {
 
       <div className="mt-6 grid gap-4 md:grid-cols-2">
         {CV_DATA.skillRows.map((row) => (
-          <div
+          <SpotlightCard
             key={row.label}
             className="card-interactive stagger-item rounded-2xl border border-[var(--hairline)] border-l-2 border-l-[var(--accent)] bg-[var(--surface-raised)] p-5 sm:p-6"
           >
             <h3 className="text-sm font-semibold text-[var(--ink)]">{row.label}</h3>
             <p className="mt-2 text-[13px] leading-relaxed text-[var(--muted)]">{row.values}</p>
-          </div>
+          </SpotlightCard>
         ))}
       </div>
     </section>

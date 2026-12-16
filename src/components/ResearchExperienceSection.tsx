@@ -1,5 +1,6 @@
 import React from "react";
 import { CV_DATA } from "@/data/portfolio";
+import { SpotlightCard } from "@/components/SpotlightCard";
 
 function renderChemText(text: string): React.ReactNode {
   const parts = text.split(/(Fe3O4)/g);
@@ -24,13 +25,10 @@ export function ResearchExperienceSection() {
         Research Experience
       </h2>
 
-      <div className="card-interactive mt-6 rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
-        <div className="grid gap-6 divide-y divide-[var(--hairline)] md:grid-cols-2 md:divide-x md:divide-y-0">
-          {CV_DATA.researchExperience.map((res, idx) => (
-            <div
-              key={res.role}
-              className={`stagger-item space-y-2.5 ${idx === 0 ? "pt-1 md:pr-6" : "pt-5 md:pl-6 md:pt-1"}`}
-            >
+      <div className="card-interactive mt-6 overflow-hidden rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)]">
+        <div className="grid divide-y divide-[var(--hairline)] md:grid-cols-2 md:divide-x md:divide-y-0">
+          {CV_DATA.researchExperience.map((res) => (
+            <SpotlightCard key={res.role} className="stagger-item space-y-2.5 p-5 sm:p-6">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <h3 className="text-sm font-semibold leading-snug text-[var(--ink)]">{res.role}</h3>
                 <span className="font-mono-data shrink-0 text-xs font-medium text-[var(--accent)]">
@@ -42,7 +40,7 @@ export function ResearchExperienceSection() {
                   <li key={bullet}>{renderChemText(bullet)}</li>
                 ))}
               </ul>
-            </div>
+            </SpotlightCard>
           ))}
         </div>
       </div>

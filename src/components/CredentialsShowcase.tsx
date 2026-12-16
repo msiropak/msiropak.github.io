@@ -58,9 +58,12 @@ function ProofPreviewCard({
               type="button"
               onClick={() => onCycle(-1)}
               aria-label={`Previous image for ${title}`}
-              className="btn-tactile inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-md text-[var(--ink)] transition-colors hover:bg-white"
+              className="btn-tactile group/prev inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-md text-[var(--ink)] transition-colors hover:bg-white"
             >
-              <ChevronLeft className="h-3.5 w-3.5" strokeWidth={1.7} />
+              <ChevronLeft
+                className="icon-spring h-3.5 w-3.5 group-hover/prev:-translate-x-0.5"
+                strokeWidth={1.7}
+              />
             </button>
             <span className="font-mono-data px-1 text-xs font-medium text-[var(--ink)]">
               {safeIdx + 1}/{proofs.length}
@@ -69,9 +72,12 @@ function ProofPreviewCard({
               type="button"
               onClick={() => onCycle(1)}
               aria-label={`Next image for ${title}`}
-              className="btn-tactile inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-md text-[var(--ink)] transition-colors hover:bg-white"
+              className="btn-tactile group/next inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-md text-[var(--ink)] transition-colors hover:bg-white"
             >
-              <ChevronRight className="h-3.5 w-3.5" strokeWidth={1.7} />
+              <ChevronRight
+                className="icon-spring h-3.5 w-3.5 group-hover/next:translate-x-0.5"
+                strokeWidth={1.7}
+              />
             </button>
           </div>
         ) : (
@@ -87,9 +93,9 @@ function ProofPreviewCard({
           type="button"
           onClick={onInspect}
           aria-label={`Enlarge ${title} records`}
-          className="btn-tactile inline-flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-md text-[var(--accent)] transition-colors hover:bg-white"
+          className="btn-tactile group/zoom inline-flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-md text-[var(--accent)] transition-colors hover:bg-white"
         >
-          <ZoomIn className="h-3.5 w-3.5" strokeWidth={1.6} />
+          <ZoomIn className="icon-spring h-3.5 w-3.5 group-hover/zoom:scale-110" strokeWidth={1.6} />
         </button>
       </div>
     </div>
@@ -112,6 +118,7 @@ export function CredentialsShowcase({
   afterAwardsSlot?: React.ReactNode;
 }) {
   const [category, setCategory] = useState<GalleryCategory>("All");
+  const [gallerySeq, setGallerySeq] = useState(0);
   const [proofImgIndex, setProofImgIndex] = useState<Record<string, number>>({});
   const [lightboxState, setLightboxState] = useState<{
     heading: string;
@@ -346,7 +353,12 @@ export function CredentialsShowcase({
                   key={cat.id}
                   type="button"
                   aria-pressed={active}
-                  onClick={() => setCategory(cat.id)}
+                  onClick={() => {
+                    if (cat.id !== category) {
+                      setCategory(cat.id);
+                      setGallerySeq((s) => s + 1);
+                    }
+                  }}
                   className={`btn-tactile pill-interactive cursor-pointer rounded-lg px-3 py-1.5 text-xs font-medium ${
                     active
                       ? "bg-[var(--ink)] text-[var(--accent-ink)]"
@@ -360,13 +372,21 @@ export function CredentialsShowcase({
           </div>
         </div>
 
-        <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
+        <div
+          key={gallerySeq}
+          className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4"
+        >
           {visibleGallery.map((entry, idx) => (
             <button
               key={entry.id}
               type="button"
               onClick={() => openGalleryAt(idx)}
-              className="btn-tactile card-interactive stagger-item animate-panel group flex cursor-zoom-in flex-col overflow-hidden rounded-xl border border-[var(--hairline)] bg-[var(--surface-raised)] text-left"
+              style={
+                gallerySeq > 0 ? { animationDelay: `${Math.min(idx * 45, 225)}ms` } : undefined
+              }
+              className={`btn-tactile card-interactive stagger-item group flex cursor-zoom-in flex-col overflow-hidden rounded-xl border border-[var(--hairline)] bg-[var(--surface-raised)] text-left ${
+                gallerySeq > 0 ? "animate-card-enter" : ""
+              }`}
             >
               <div
                 className={`aspect-[4/3] w-full overflow-hidden border-b border-[var(--hairline)] ${

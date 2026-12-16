@@ -16,6 +16,7 @@
   --hairline: rgba(22, 48, 86, 0.11);
   --hairline-strong: rgba(22, 48, 86, 0.22);
   --ease-mineral: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 html {
@@ -135,6 +136,17 @@ a {
   }
 }
 
+@keyframes cardFilterEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
 .accordion-grid {
   display: grid;
   grid-template-rows: 0fr;
@@ -182,7 +194,7 @@ a {
 
 .pill-interactive {
   transition:
-    transform 180ms var(--ease-mineral),
+    transform 220ms var(--ease-spring),
     background-color 180ms ease,
     color 180ms ease,
     border-color 180ms ease;
@@ -190,6 +202,37 @@ a {
 
 .pill-interactive:hover {
   transform: translateY(-1px);
+}
+
+.icon-spring {
+  transition: transform 240ms var(--ease-spring);
+}
+
+.spot-surface {
+  position: relative;
+  isolation: isolate;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .spot-surface::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    background: radial-gradient(
+      300px circle at var(--mx, 50%) var(--my, 50%),
+      rgba(15, 118, 110, 0.065),
+      transparent 70%
+    );
+    transition: opacity 280ms ease;
+  }
+
+  .spot-surface:hover::before {
+    opacity: 1;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -202,7 +245,11 @@ a {
   }
 
   .animate-pop {
-    animation: subtlePop 280ms var(--ease-mineral) both;
+    animation: subtlePop 280ms var(--ease-spring) both;
+  }
+
+  .animate-card-enter {
+    animation: cardFilterEnter 340ms var(--ease-spring) both;
   }
 
   .hero-rise-1 {
@@ -247,9 +294,12 @@ a {
   .card-interactive:hover,
   .pill-interactive,
   .pill-interactive:hover,
+  .icon-spring,
+  .spot-surface::before,
   .animate-panel,
   .animate-backdrop,
   .animate-pop,
+  .animate-card-enter,
   .hero-rise-1,
   .hero-rise-2,
   .hero-rise-3,

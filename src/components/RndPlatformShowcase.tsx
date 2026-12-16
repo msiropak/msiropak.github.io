@@ -1,5 +1,6 @@
 import React from "react";
 import { COMPETENCIES } from "@/data/portfolio";
+import { SpotlightCard } from "@/components/SpotlightCard";
 
 interface ExperiencePillar {
   title: string;
@@ -50,9 +51,9 @@ export function RndPlatformShowcase() {
         {/* Equal 3-column grid so all three Experience points share the same typography and rhythm */}
         <div className="grid divide-y divide-[var(--hairline)] lg:grid-cols-3 lg:divide-x lg:divide-y-0">
           {EXPERIENCE_PILLARS.map((pillar) => (
-            <div
+            <SpotlightCard
               key={pillar.title}
-              className="stagger-item flex flex-col justify-between gap-5 p-5 transition-colors duration-200 hover:bg-[var(--surface)]/25 sm:p-6"
+              className="stagger-item flex flex-col justify-between gap-5 p-5 transition-colors duration-200 sm:p-6"
             >
               <div className="space-y-2">
                 <h4 className="text-sm font-semibold leading-snug text-[var(--ink)]">
@@ -73,7 +74,7 @@ export function RndPlatformShowcase() {
                   </span>
                 ))}
               </div>
-            </div>
+            </SpotlightCard>
           ))}
         </div>
       </div>

@@ -10,6 +10,7 @@ import { SkillsSection } from "@/components/SkillsSection";
 import { CopyEmailButton } from "@/components/CopyEmailButton";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { BackToTopButton } from "@/components/BackToTopButton";
+import { SpotlightCard } from "@/components/SpotlightCard";
 import { PROFILE } from "@/data/portfolio";
 
 export default function HomePage() {
@@ -120,13 +121,10 @@ export default function HomePage() {
               Education
             </h2>
 
-            <div className="card-interactive mt-6 rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)] p-5 sm:p-6">
-              <div className="grid gap-6 divide-y divide-[var(--hairline)] md:grid-cols-2 md:divide-x md:divide-y-0">
-                {PROFILE.education.map((edu, idx) => (
-                  <div
-                    key={edu.degree}
-                    className={`stagger-item space-y-2 ${idx === 0 ? "pt-1 md:pr-6" : "pt-5 md:pl-6 md:pt-1"}`}
-                  >
+            <div className="card-interactive mt-6 overflow-hidden rounded-2xl border border-[var(--hairline)] bg-[var(--surface-raised)]">
+              <div className="grid divide-y divide-[var(--hairline)] md:grid-cols-2 md:divide-x md:divide-y-0">
+                {PROFILE.education.map((edu) => (
+                  <SpotlightCard key={edu.degree} className="stagger-item space-y-2 p-5 sm:p-6">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <h3 className="text-sm font-semibold text-[var(--ink)]">{edu.degree}</h3>
                       <span className="font-mono-data text-xs font-medium text-[var(--accent)]">
@@ -143,7 +141,7 @@ export default function HomePage() {
                     <p className="text-[13px] leading-relaxed text-[var(--muted)]">
                       <span className="font-medium text-[var(--ink)]">Research:</span> {edu.thesis}
                     </p>
-                  </div>
+                  </SpotlightCard>
                 ))}
               </div>
             </div>

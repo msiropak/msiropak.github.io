@@ -26,6 +26,7 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
   const [activeId, setActiveId] = useState<string>(isCvPage ? "cv" : "about");
   const [scrollProgress, setScrollProgress] = useState<number>(0);
+  const [scrolled, setScrolled] = useState<boolean>(false);
 
   useEffect(() => {
     let rafId = 0;
@@ -35,6 +36,7 @@ export function Navbar() {
       const maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
       const pct = Math.min(1, Math.max(0, window.scrollY / maxScroll));
       setScrollProgress(pct);
+      setScrolled(window.scrollY > 12);
     };
 
     const onScroll = () => {
@@ -86,7 +88,14 @@ export function Navbar() {
   }, [isCvPage]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[var(--hairline)] bg-[var(--bg)]/95 backdrop-blur-sm transition-colors duration-200 print:hidden">
+    <header
+      data-scrolled={scrolled}
+      className={`sticky top-0 z-40 border-b transition-[border-color,box-shadow,background-color] duration-300 print:hidden ${
+        scrolled
+          ? "border-[var(--hairline-strong)] bg-[var(--bg)]/95 shadow-[0_8px_24px_-16px_rgba(22,48,86,0.18)] backdrop-blur-md"
+          : "border-[var(--hairline)] bg-[var(--bg)]/95 backdrop-blur-sm"
+      }`}
+    >
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-2.5 sm:px-6 lg:px-4 xl:gap-3 xl:px-6">
         <Link
           href="/"
